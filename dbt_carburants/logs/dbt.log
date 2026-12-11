@@ -8231,3 +8231,2527 @@ Finished 'internal' successfully [20.7s]
 14:51:32.583010 [info ]: 
 ==================== Execution Summary =====================
 Finished 'internal' successfully [20.7s]
+==================== 2026-10-29T16:08:07.502974Z | 01a1886b-2bbb-7360-b165-4e6a162935d5 ====================
+16:08:28.084042 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [20.6s]
+==================== 2026-11-01T18:31:03.244312Z | 01a19861-1b42-7750-b825-714f9baabbce ====================
+18:31:23.598173 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [20.4s]
+==================== 2026-11-02T13:04:31.237652Z | 01a19c5c-8380-7e03-9dfe-6427e015266c ====================
+13:04:51.894357 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [20.7s]
+[0m18:11:50.802219 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B7BDE01E80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B7C0607610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B7C0607ED0>]}
+
+
+============================== 18:11:50.833925 | aafabeb9-5935-4cfb-84d3-4e028286ddd7 ==============================
+[0m18:11:50.833925 [info ] [MainThread]: Running with dbt=1.12.0
+[0m18:11:50.836472 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\ishimwe elodie\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\ishimwe elodie\\Desktop\\Luminy\\Nouveau dossier\\projet-carburants\\dbt_carburants\\logs'}
+[0m18:11:53.021251 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'aafabeb9-5935-4cfb-84d3-4e028286ddd7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B7BE559940>]}
+[0m18:11:53.434924 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'aafabeb9-5935-4cfb-84d3-4e028286ddd7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B7BC3896A0>]}
+[0m18:11:53.520148 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m18:11:58.181150 [debug] [MainThread]: checksum: f2b7e952cbd10a45fd095afc2a910c2b1a575737220b2096ff63b1100c995e18, vars: {}, profile: dbt_carburants, target: dev, version: 1.12.0
+[0m18:11:59.846813 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m18:11:59.847810 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m18:11:59.848542 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m18:11:59.879956 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'aafabeb9-5935-4cfb-84d3-4e028286ddd7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B7C0D6E350>]}
+[0m18:12:00.622796 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\manifest.json
+[0m18:12:00.791396 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\semantic_manifest.json
+[0m18:12:01.520472 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\osi_document.json
+[0m18:12:01.825707 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'aafabeb9-5935-4cfb-84d3-4e028286ddd7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B7C0CAE7B0>]}
+[0m18:12:01.827399 [info ] [MainThread]: Found 5 models, 3 data tests, 1 source, 478 macros
+[0m18:12:01.829287 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'aafabeb9-5935-4cfb-84d3-4e028286ddd7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B7C0D3B850>]}
+[0m18:12:01.836378 [info ] [MainThread]: 
+[0m18:12:01.840317 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m18:12:01.850147 [info ] [MainThread]: 
+[0m18:12:01.859136 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m18:12:01.959428 [debug] [ThreadPool]: Acquiring new postgres connection 'list_carburants'
+[0m18:12:02.020000 [debug] [ThreadPool]: Acquiring new postgres connection 'list_carburants'
+[0m18:12:03.542769 [debug] [ThreadPool]: Using postgres connection "list_carburants"
+[0m18:12:03.544251 [debug] [ThreadPool]: On list_carburants: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "connection_name": "list_carburants"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m18:12:03.545888 [debug] [ThreadPool]: Using postgres connection "list_carburants"
+[0m18:12:03.547653 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:12:03.550069 [debug] [ThreadPool]: On list_carburants: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "connection_name": "list_carburants"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m18:12:03.557394 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:12:04.215323 [debug] [ThreadPool]: SQL status: SELECT 6 in 0.658 seconds
+[0m18:12:04.217033 [debug] [ThreadPool]: SQL status: SELECT 6 in 0.670 seconds
+[0m18:12:04.220343 [debug] [ThreadPool]: On list_carburants: Close
+[0m18:12:04.224100 [debug] [ThreadPool]: On list_carburants: Close
+[0m18:12:04.236867 [debug] [ThreadPool]: Acquiring new postgres connection 'list_carburants_silver'
+[0m18:12:04.259302 [debug] [ThreadPool]: Acquiring new postgres connection 'list_carburants_gold'
+[0m18:12:04.260958 [debug] [ThreadPool]: Using postgres connection "list_carburants_silver"
+[0m18:12:04.266178 [debug] [ThreadPool]: Using postgres connection "list_carburants_gold"
+[0m18:12:04.272058 [debug] [ThreadPool]: On list_carburants_silver: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "connection_name": "list_carburants_silver"} */
+select
+      'carburants' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'silver'
+    union all
+    select
+      'carburants' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'silver'
+    union all
+    select
+      'carburants' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'silver'
+    union all
+    select distinct
+     'carburants' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'silver'
+  
+[0m18:12:04.273772 [debug] [ThreadPool]: On list_carburants_gold: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "connection_name": "list_carburants_gold"} */
+select
+      'carburants' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'gold'
+    union all
+    select
+      'carburants' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'gold'
+    union all
+    select
+      'carburants' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'gold'
+    union all
+    select distinct
+     'carburants' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'gold'
+  
+[0m18:12:04.275083 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:12:04.276554 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m18:12:04.765511 [debug] [ThreadPool]: SQL status: SELECT 3 in 0.489 seconds
+[0m18:12:04.768489 [debug] [ThreadPool]: On list_carburants_gold: ROLLBACK
+[0m18:12:04.770954 [debug] [ThreadPool]: On list_carburants_gold: Close
+[0m18:12:04.894125 [debug] [ThreadPool]: SQL status: SELECT 2 in 0.619 seconds
+[0m18:12:04.897649 [debug] [ThreadPool]: On list_carburants_silver: ROLLBACK
+[0m18:12:04.899619 [debug] [ThreadPool]: On list_carburants_silver: Close
+[0m18:12:04.915136 [debug] [MainThread]: Using postgres connection "master"
+[0m18:12:04.917395 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m18:12:04.919518 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m18:12:05.560038 [debug] [MainThread]: SQL status: SELECT 0 in 0.640 seconds
+[0m18:12:05.563972 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'aafabeb9-5935-4cfb-84d3-4e028286ddd7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B7C1027520>]}
+[0m18:12:05.567449 [debug] [MainThread]: On master: ROLLBACK
+[0m18:12:05.570147 [debug] [MainThread]: On master: COMMIT
+[0m18:12:05.571553 [debug] [MainThread]: Using postgres connection "master"
+[0m18:12:05.572541 [debug] [MainThread]: On master: COMMIT
+[0m18:12:05.575079 [debug] [MainThread]: SQL status: COMMIT in 0.001 seconds
+[0m18:12:05.576629 [debug] [MainThread]: On master: Close
+[0m18:12:05.695452 [debug] [Thread-2 (]: Began running node model.projet_carburants.silver_stations
+[0m18:12:05.701192 [debug] [Thread-1 (]: Began running node model.projet_carburants.silver_prices
+[0m18:12:05.698373 [info ] [Thread-2 (]: 2 of 5 START sql table model silver.silver_stations ............................ [RUN]
+[0m18:12:05.728478 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.projet_carburants.silver_stations'
+[0m18:12:05.729316 [debug] [Thread-2 (]: Began compiling node model.projet_carburants.silver_stations
+[0m18:12:05.747572 [debug] [Thread-2 (]: Writing injected SQL for node "model.projet_carburants.silver_stations"
+[0m18:12:05.703771 [info ] [Thread-1 (]: 1 of 5 START sql table model silver.silver_prices .............................. [RUN]
+[0m18:12:05.749835 [debug] [Thread-1 (]: Acquiring new postgres connection 'model.projet_carburants.silver_prices'
+[0m18:12:05.751569 [debug] [Thread-1 (]: Began compiling node model.projet_carburants.silver_prices
+[0m18:12:05.760480 [debug] [Thread-1 (]: Writing injected SQL for node "model.projet_carburants.silver_prices"
+[0m18:12:05.764005 [debug] [Thread-2 (]: Began executing node model.projet_carburants.silver_stations
+[0m18:12:05.805978 [debug] [Thread-1 (]: Began executing node model.projet_carburants.silver_prices
+[0m18:12:06.036212 [debug] [Thread-2 (]: Writing runtime sql for node "model.projet_carburants.silver_stations"
+[0m18:12:06.038682 [debug] [Thread-1 (]: Writing runtime sql for node "model.projet_carburants.silver_prices"
+[0m18:12:06.044839 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.silver_stations"
+[0m18:12:06.046241 [debug] [Thread-1 (]: Using postgres connection "model.projet_carburants.silver_prices"
+[0m18:12:06.049177 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_stations"} */
+
+  
+    
+
+  create  table "carburants"."silver"."silver_stations__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+with source_data as (
+    select
+        id,
+        snapshot_date,
+        nullif(trim(adresse), '') as adresse,
+        nullif(trim(ville), '') as ville,
+        nullif(trim(cp), '') as cp,
+        nullif(trim(departement), '') as departement,
+        nullif(trim(region), '') as region,
+        nullif(trim(code_departement), '') as code_departement,
+
+        -- Type de station (A = Autoroute, R = Route)
+        nullif(trim(pop), '') as type_station,
+
+        -- Services disponibles
+        nullif(trim(services_service), '') as services,
+
+        -- Coordonnées GPS nettoyées
+        case
+            when abs(cast(latitude as double precision)) > 1000
+                then cast(latitude as double precision) / 100000.0
+            else cast(latitude as double precision)
+        end as latitude,
+
+        case
+            when abs(cast(longitude as double precision)) > 1000
+                then cast(longitude as double precision) / 100000.0
+            else cast(longitude as double precision)
+        end as longitude,
+
+        nullif(trim(carburants_disponibles), '') as carburants_disponibles,
+        nullif(trim(horaires_automate_24_24), '') as horaires_automate_24_24,
+        gazole_prix, sp95_prix, sp98_prix, e10_prix, e85_prix, gplc_prix
+    from "carburants"."public"."carburants_raw"
+    where id is not null
+)
+
+-- Une seule ligne par station : la plus récente
+select distinct on (id)
+    id,
+    adresse,
+    ville,
+    cp,
+    departement,
+    region,
+    code_departement,
+    type_station,
+    services,
+    latitude,
+    longitude,
+    carburants_disponibles,
+    horaires_automate_24_24,
+    snapshot_date as derniere_vue,
+    current_timestamp as date_collecte
+from source_data
+where latitude is not null
+    and longitude is not null
+    and (
+        gazole_prix is not null
+        or sp95_prix is not null
+        or sp98_prix is not null
+        or e10_prix is not null
+        or e85_prix is not null
+        or gplc_prix is not null
+    )
+order by id, snapshot_date desc
+  );
+  
+[0m18:12:06.050740 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_prices"} */
+
+  
+    
+
+  create  table "carburants"."silver"."silver_prices__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'gazole' as carburant,
+    cast(gazole_prix as double precision) as prix,
+    cast(gazole_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where gazole_prix is not null
+
+union all
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'sp95' as carburant,
+    cast(sp95_prix as double precision) as prix,
+    cast(sp95_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where sp95_prix is not null
+
+union all
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'sp98' as carburant,
+    cast(sp98_prix as double precision) as prix,
+    cast(sp98_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where sp98_prix is not null
+
+union all
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'e10' as carburant,
+    cast(e10_prix as double precision) as prix,
+    cast(e10_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where e10_prix is not null
+
+union all
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'e85' as carburant,
+    cast(e85_prix as double precision) as prix,
+    cast(e85_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where e85_prix is not null
+
+union all
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'gplc' as carburant,
+    cast(gplc_prix as double precision) as prix,
+    cast(gplc_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where gplc_prix is not null
+
+
+  );
+  
+[0m18:12:06.053079 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m18:12:06.054206 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m18:12:18.495928 [debug] [Thread-2 (]: SQL status: SELECT 9893 in 12.442 seconds
+[0m18:12:18.534236 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.silver_stations"
+[0m18:12:18.538238 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_stations"} */
+alter table "carburants"."silver"."silver_stations" rename to "silver_stations__dbt_backup"
+[0m18:12:18.546721 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.006 seconds
+[0m18:12:18.553110 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.silver_stations"
+[0m18:12:18.554645 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_stations"} */
+alter table "carburants"."silver"."silver_stations__dbt_tmp" rename to "silver_stations"
+[0m18:12:18.557695 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.002 seconds
+[0m18:12:18.627388 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: COMMIT
+[0m18:12:18.629429 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.silver_stations"
+[0m18:12:18.631739 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: COMMIT
+[0m18:12:18.640157 [debug] [Thread-2 (]: SQL status: COMMIT in 0.006 seconds
+[0m18:12:18.662275 [debug] [Thread-2 (]: Applying DROP to: "carburants"."silver"."silver_stations__dbt_backup"
+[0m18:12:18.679474 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.silver_stations"
+[0m18:12:18.680823 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_stations"} */
+drop table if exists "carburants"."silver"."silver_stations__dbt_backup" cascade
+[0m18:12:18.748841 [debug] [Thread-2 (]: SQL status: DROP TABLE in 0.066 seconds
+[0m18:12:18.759730 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: Close
+[0m18:12:18.775844 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'aafabeb9-5935-4cfb-84d3-4e028286ddd7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B7C0D83A10>]}
+[0m18:12:18.778981 [info ] [Thread-2 (]: 2 of 5 OK created sql table model silver.silver_stations ....................... [[32mSELECT 9893[0m in 13.03s]
+[0m18:12:18.789142 [debug] [Thread-2 (]: Finished running node model.projet_carburants.silver_stations
+[0m18:13:19.493019 [debug] [Thread-1 (]: SQL status: SELECT 620129 in 73.428 seconds
+[0m18:13:19.550292 [debug] [Thread-1 (]: Using postgres connection "model.projet_carburants.silver_prices"
+[0m18:13:19.551698 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_prices"} */
+alter table "carburants"."silver"."silver_prices" rename to "silver_prices__dbt_backup"
+[0m18:13:19.569927 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.016 seconds
+[0m18:13:19.576683 [debug] [Thread-1 (]: Using postgres connection "model.projet_carburants.silver_prices"
+[0m18:13:19.577487 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_prices"} */
+alter table "carburants"."silver"."silver_prices__dbt_tmp" rename to "silver_prices"
+[0m18:13:19.582507 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.003 seconds
+[0m18:13:19.596619 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: COMMIT
+[0m18:13:19.597517 [debug] [Thread-1 (]: Using postgres connection "model.projet_carburants.silver_prices"
+[0m18:13:19.598484 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: COMMIT
+[0m18:13:19.600819 [debug] [Thread-1 (]: SQL status: COMMIT in 0.002 seconds
+[0m18:13:19.606737 [debug] [Thread-1 (]: Applying DROP to: "carburants"."silver"."silver_prices__dbt_backup"
+[0m18:13:19.609574 [debug] [Thread-1 (]: Using postgres connection "model.projet_carburants.silver_prices"
+[0m18:13:19.610915 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_prices"} */
+drop table if exists "carburants"."silver"."silver_prices__dbt_backup" cascade
+[0m18:13:19.643683 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.032 seconds
+[0m18:13:19.647854 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: Close
+[0m18:13:19.657120 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'aafabeb9-5935-4cfb-84d3-4e028286ddd7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B7C0EAB330>]}
+[0m18:13:19.664678 [info ] [Thread-1 (]: 1 of 5 OK created sql table model silver.silver_prices ......................... [[32mSELECT 620129[0m in 73.90s]
+[0m18:13:19.668102 [debug] [Thread-1 (]: Finished running node model.projet_carburants.silver_prices
+[0m18:13:19.689701 [debug] [Thread-2 (]: Began running node model.projet_carburants.gold_stats_region
+[0m18:13:19.692596 [debug] [Thread-4 (]: Began running node model.projet_carburants.gold_stations_prices
+[0m18:13:19.697642 [debug] [Thread-3 (]: Began running node model.projet_carburants.gold_prix_quotidien_dept
+[0m18:13:19.696263 [info ] [Thread-2 (]: 5 of 5 START sql table model gold.gold_stats_region ............................ [RUN]
+[0m18:13:19.699046 [info ] [Thread-4 (]: 4 of 5 START sql table model gold.gold_stations_prices ......................... [RUN]
+[0m18:13:19.710764 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.projet_carburants.silver_stations, now model.projet_carburants.gold_stats_region)
+[0m18:13:19.713394 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.projet_carburants.gold_stations_prices'
+[0m18:13:19.703639 [info ] [Thread-3 (]: 3 of 5 START sql table model gold.gold_prix_quotidien_dept ..................... [RUN]
+[0m18:13:19.715631 [debug] [Thread-2 (]: Began compiling node model.projet_carburants.gold_stats_region
+[0m18:13:19.717402 [debug] [Thread-4 (]: Began compiling node model.projet_carburants.gold_stations_prices
+[0m18:13:19.723076 [debug] [Thread-3 (]: Acquiring new postgres connection 'model.projet_carburants.gold_prix_quotidien_dept'
+[0m18:13:19.748408 [debug] [Thread-2 (]: Writing injected SQL for node "model.projet_carburants.gold_stats_region"
+[0m18:13:19.762540 [debug] [Thread-4 (]: Writing injected SQL for node "model.projet_carburants.gold_stations_prices"
+[0m18:13:19.763624 [debug] [Thread-3 (]: Began compiling node model.projet_carburants.gold_prix_quotidien_dept
+[0m18:13:19.773606 [debug] [Thread-3 (]: Writing injected SQL for node "model.projet_carburants.gold_prix_quotidien_dept"
+[0m18:13:19.781697 [debug] [Thread-2 (]: Began executing node model.projet_carburants.gold_stats_region
+[0m18:13:19.850262 [debug] [Thread-3 (]: Began executing node model.projet_carburants.gold_prix_quotidien_dept
+[0m18:13:19.856219 [debug] [Thread-4 (]: Began executing node model.projet_carburants.gold_stations_prices
+[0m18:13:19.942675 [debug] [Thread-3 (]: Writing runtime sql for node "model.projet_carburants.gold_prix_quotidien_dept"
+[0m18:13:19.865311 [debug] [Thread-2 (]: Writing runtime sql for node "model.projet_carburants.gold_stats_region"
+[0m18:13:20.007987 [debug] [Thread-4 (]: Writing runtime sql for node "model.projet_carburants.gold_stations_prices"
+[0m18:13:20.033016 [debug] [Thread-3 (]: Using postgres connection "model.projet_carburants.gold_prix_quotidien_dept"
+[0m18:13:20.048084 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_prix_quotidien_dept"} */
+
+  
+    
+
+  create  table "carburants"."gold"."gold_prix_quotidien_dept__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+-- Une ligne par jour x département x carburant : la série temporelle du projet
+select
+    p.snapshot_date,
+    s.code_departement,
+    s.departement,
+    s.region,
+    p.carburant,
+    count(distinct s.id) as nb_stations,
+    round(avg(p.prix)::numeric, 4) as prix_moyen,
+    round((percentile_cont(0.5) within group (order by p.prix))::numeric, 4) as prix_median
+from "carburants"."silver"."silver_stations" s
+inner join "carburants"."silver"."silver_prices" p
+    on s.id = p.station_id
+where p.prix between 0.5 and 4  -- écarte les prix aberrants
+group by
+    p.snapshot_date,
+    s.code_departement,
+    s.departement,
+    s.region,
+    p.carburant
+  );
+  
+[0m18:13:20.050408 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m18:13:20.063989 [debug] [Thread-4 (]: Using postgres connection "model.projet_carburants.gold_stations_prices"
+[0m18:13:20.078327 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stations_prices"} */
+
+  
+    
+
+  create  table "carburants"."gold"."gold_stations_prices__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+select
+    s.id,
+    s.adresse,
+    s.ville,
+    s.cp,
+    s.departement,
+    s.region,
+    s.code_departement,
+    s.type_station,
+    s.services,
+    s.latitude,
+    s.longitude,
+    p.carburant,
+    p.prix,
+    p.date_maj,
+    p.snapshot_date,
+    s.date_collecte
+from "carburants"."silver"."silver_stations" s
+inner join "carburants"."silver"."silver_prices" p
+    on s.id = p.station_id
+  );
+  
+[0m18:13:20.095929 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.gold_stats_region"
+[0m18:13:20.097111 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m18:13:20.105090 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stats_region"} */
+
+  
+    
+
+  create  table "carburants"."gold"."gold_stats_region__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+select
+    p.snapshot_date,
+    s.region,
+    s.departement,
+    s.code_departement,
+    s.type_station,
+    p.carburant,
+    count(distinct s.id) as nb_stations,
+    round(avg(p.prix)::numeric, 3) as prix_moyen,
+    min(p.prix) as prix_min,
+    max(p.prix) as prix_max
+from "carburants"."silver"."silver_stations" s
+inner join "carburants"."silver"."silver_prices" p
+    on s.id = p.station_id
+group by
+    p.snapshot_date,
+    s.region,
+    s.departement,
+    s.code_departement,
+    s.type_station,
+    p.carburant
+  );
+  
+[0m18:13:20.115074 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m18:13:34.101959 [debug] [Thread-3 (]: SQL status: SELECT 11479 in 14.050 seconds
+[0m18:13:34.118951 [debug] [Thread-3 (]: Using postgres connection "model.projet_carburants.gold_prix_quotidien_dept"
+[0m18:13:34.247196 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_prix_quotidien_dept"} */
+alter table "carburants"."gold"."gold_prix_quotidien_dept" rename to "gold_prix_quotidien_dept__dbt_backup"
+[0m18:13:34.259411 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.003 seconds
+[0m18:13:34.332824 [debug] [Thread-3 (]: Using postgres connection "model.projet_carburants.gold_prix_quotidien_dept"
+[0m18:13:34.349582 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_prix_quotidien_dept"} */
+alter table "carburants"."gold"."gold_prix_quotidien_dept__dbt_tmp" rename to "gold_prix_quotidien_dept"
+[0m18:13:34.353726 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.002 seconds
+[0m18:13:34.394873 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: COMMIT
+[0m18:13:34.404791 [debug] [Thread-3 (]: Using postgres connection "model.projet_carburants.gold_prix_quotidien_dept"
+[0m18:13:34.435181 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: COMMIT
+[0m18:13:34.541619 [debug] [Thread-3 (]: SQL status: COMMIT in 0.038 seconds
+[0m18:13:34.603111 [debug] [Thread-3 (]: Applying DROP to: "carburants"."gold"."gold_prix_quotidien_dept__dbt_backup"
+[0m18:13:34.604453 [debug] [Thread-2 (]: SQL status: SELECT 19356 in 14.489 seconds
+[0m18:13:34.612951 [debug] [Thread-3 (]: Using postgres connection "model.projet_carburants.gold_prix_quotidien_dept"
+[0m18:13:34.631588 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.gold_stats_region"
+[0m18:13:34.632843 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_prix_quotidien_dept"} */
+drop table if exists "carburants"."gold"."gold_prix_quotidien_dept__dbt_backup" cascade
+[0m18:13:34.633786 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stats_region"} */
+alter table "carburants"."gold"."gold_stats_region" rename to "gold_stats_region__dbt_backup"
+[0m18:13:34.766965 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.131 seconds
+[0m18:13:34.784094 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.gold_stats_region"
+[0m18:13:34.786114 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stats_region"} */
+alter table "carburants"."gold"."gold_stats_region__dbt_tmp" rename to "gold_stats_region"
+[0m18:13:34.788410 [debug] [Thread-3 (]: SQL status: DROP TABLE in 0.153 seconds
+[0m18:13:34.794804 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: Close
+[0m18:13:34.797859 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.010 seconds
+[0m18:13:34.804439 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: COMMIT
+[0m18:13:34.806211 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'aafabeb9-5935-4cfb-84d3-4e028286ddd7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B7C126F7F0>]}
+[0m18:13:34.812225 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.gold_stats_region"
+[0m18:13:34.816542 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: COMMIT
+[0m18:13:34.815196 [info ] [Thread-3 (]: 3 of 5 OK created sql table model gold.gold_prix_quotidien_dept ................ [[32mSELECT 11479[0m in 15.09s]
+[0m18:13:34.819408 [debug] [Thread-3 (]: Finished running node model.projet_carburants.gold_prix_quotidien_dept
+[0m18:13:34.913327 [debug] [Thread-2 (]: SQL status: COMMIT in 0.095 seconds
+[0m18:13:34.918490 [debug] [Thread-2 (]: Applying DROP to: "carburants"."gold"."gold_stats_region__dbt_backup"
+[0m18:13:34.935947 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.gold_stats_region"
+[0m18:13:34.938782 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stats_region"} */
+drop table if exists "carburants"."gold"."gold_stats_region__dbt_backup" cascade
+[0m18:13:35.160298 [debug] [Thread-2 (]: SQL status: DROP TABLE in 0.213 seconds
+[0m18:13:35.164263 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: Close
+[0m18:13:35.168925 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'aafabeb9-5935-4cfb-84d3-4e028286ddd7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B7C11323D0>]}
+[0m18:13:35.170988 [info ] [Thread-2 (]: 5 of 5 OK created sql table model gold.gold_stats_region ....................... [[32mSELECT 19356[0m in 15.46s]
+[0m18:13:35.179801 [debug] [Thread-2 (]: Finished running node model.projet_carburants.gold_stats_region
+[0m18:13:41.630455 [debug] [Thread-4 (]: SQL status: SELECT 620129 in 21.533 seconds
+[0m18:13:41.642165 [debug] [Thread-4 (]: Using postgres connection "model.projet_carburants.gold_stations_prices"
+[0m18:13:41.643421 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stations_prices"} */
+alter table "carburants"."gold"."gold_stations_prices" rename to "gold_stations_prices__dbt_backup"
+[0m18:13:41.646509 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.002 seconds
+[0m18:13:41.654932 [debug] [Thread-4 (]: Using postgres connection "model.projet_carburants.gold_stations_prices"
+[0m18:13:41.657795 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stations_prices"} */
+alter table "carburants"."gold"."gold_stations_prices__dbt_tmp" rename to "gold_stations_prices"
+[0m18:13:41.661831 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.002 seconds
+[0m18:13:41.665932 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: COMMIT
+[0m18:13:41.667533 [debug] [Thread-4 (]: Using postgres connection "model.projet_carburants.gold_stations_prices"
+[0m18:13:41.670850 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: COMMIT
+[0m18:13:41.793503 [debug] [Thread-4 (]: SQL status: COMMIT in 0.120 seconds
+[0m18:13:41.798737 [debug] [Thread-4 (]: Applying DROP to: "carburants"."gold"."gold_stations_prices__dbt_backup"
+[0m18:13:41.801934 [debug] [Thread-4 (]: Using postgres connection "model.projet_carburants.gold_stations_prices"
+[0m18:13:41.803492 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stations_prices"} */
+drop table if exists "carburants"."gold"."gold_stations_prices__dbt_backup" cascade
+[0m18:13:41.834073 [debug] [Thread-4 (]: SQL status: DROP TABLE in 0.028 seconds
+[0m18:13:41.841492 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: Close
+[0m18:13:41.844504 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'aafabeb9-5935-4cfb-84d3-4e028286ddd7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B7C0E82510>]}
+[0m18:13:41.846692 [info ] [Thread-4 (]: 4 of 5 OK created sql table model gold.gold_stations_prices .................... [[32mSELECT 620129[0m in 22.13s]
+[0m18:13:41.850075 [debug] [Thread-4 (]: Finished running node model.projet_carburants.gold_stations_prices
+[0m18:13:41.883187 [debug] [MainThread]: On master: COMMIT
+[0m18:13:41.885664 [debug] [MainThread]: Using postgres connection "master"
+[0m18:13:41.890176 [debug] [MainThread]: On master: COMMIT
+[0m18:13:41.892745 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m18:13:42.065841 [debug] [MainThread]: SQL status: COMMIT in 0.174 seconds
+[0m18:13:42.066964 [debug] [MainThread]: On master: Close
+[0m18:13:42.073492 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m18:13:42.074862 [debug] [MainThread]: Connection 'list_carburants' was properly closed.
+[0m18:13:42.075841 [debug] [MainThread]: Connection 'list_carburants' was properly closed.
+[0m18:13:42.080201 [debug] [MainThread]: Connection 'list_carburants_silver' was properly closed.
+[0m18:13:42.081387 [debug] [MainThread]: Connection 'list_carburants_gold' was properly closed.
+[0m18:13:42.082369 [debug] [MainThread]: Connection 'model.projet_carburants.gold_stats_region' was properly closed.
+[0m18:13:42.083414 [debug] [MainThread]: Connection 'model.projet_carburants.silver_prices' was properly closed.
+[0m18:13:42.085480 [debug] [MainThread]: Connection 'model.projet_carburants.gold_stations_prices' was properly closed.
+[0m18:13:42.086507 [debug] [MainThread]: Connection 'model.projet_carburants.gold_prix_quotidien_dept' was properly closed.
+[0m18:13:42.095331 [info ] [MainThread]: 
+[0m18:13:42.098989 [info ] [MainThread]: Finished running 5 table models in 0 hours 1 minutes and 40.23 seconds (100.23s).
+[0m18:13:42.109993 [debug] [MainThread]: Command end result
+[0m18:13:42.278769 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\manifest.json
+[0m18:13:42.339552 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\semantic_manifest.json
+[0m18:13:42.355609 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\osi_document.json
+[0m18:13:42.430487 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\run_results.json
+[0m18:13:42.432354 [info ] [MainThread]: 
+[0m18:13:42.436144 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m18:13:42.441429 [info ] [MainThread]: 
+[0m18:13:42.537324 [info ] [MainThread]: Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=5
+[0m18:13:42.570985 [debug] [MainThread]: Command `dbt run` succeeded at 18:13:42.569938 after 112.80 seconds
+[0m18:13:42.586705 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B7C08F7890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B7C04194F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B7C0EB9130>]}
+[0m18:13:42.594293 [debug] [MainThread]: Flushing usage events
+[0m18:13:44.160065 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m10:11:10.194049 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022931431E80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022933C27ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022933C27890>]}
+
+
+============================== 10:11:10.260267 | 8801b963-7bb9-46ca-8542-05ba2daa74f2 ==============================
+[0m10:11:10.260267 [info ] [MainThread]: Running with dbt=1.12.0
+[0m10:11:10.264916 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\ishimwe elodie\\.dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\ishimwe elodie\\Desktop\\Luminy\\Nouveau dossier\\projet-carburants\\dbt_carburants\\logs'}
+[0m10:11:12.507802 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '8801b963-7bb9-46ca-8542-05ba2daa74f2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022931B79940>]}
+[0m10:11:12.888416 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '8801b963-7bb9-46ca-8542-05ba2daa74f2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002292F9B56A0>]}
+[0m10:11:12.899139 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m10:11:15.726273 [debug] [MainThread]: checksum: f2b7e952cbd10a45fd095afc2a910c2b1a575737220b2096ff63b1100c995e18, vars: {}, profile: dbt_carburants, target: dev, version: 1.12.0
+[0m10:11:17.514425 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m10:11:17.515864 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m10:11:17.517478 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m10:11:17.543453 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '8801b963-7bb9-46ca-8542-05ba2daa74f2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000229342BE350>]}
+[0m10:11:17.929705 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\manifest.json
+[0m10:11:17.944173 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\semantic_manifest.json
+[0m10:11:18.297230 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\osi_document.json
+[0m10:11:18.393429 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '8801b963-7bb9-46ca-8542-05ba2daa74f2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000229341FE7B0>]}
+[0m10:11:18.397877 [info ] [MainThread]: Found 5 models, 3 data tests, 1 source, 478 macros
+[0m10:11:18.400718 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '8801b963-7bb9-46ca-8542-05ba2daa74f2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002293428B850>]}
+[0m10:11:18.406878 [info ] [MainThread]: 
+[0m10:11:18.409008 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m10:11:18.412005 [info ] [MainThread]: 
+[0m10:11:18.420889 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m10:11:18.438609 [debug] [ThreadPool]: Acquiring new postgres connection 'list_carburants'
+[0m10:11:18.460239 [debug] [ThreadPool]: Acquiring new postgres connection 'list_carburants'
+[0m10:11:19.451601 [debug] [ThreadPool]: Using postgres connection "list_carburants"
+[0m10:11:19.453039 [debug] [ThreadPool]: Using postgres connection "list_carburants"
+[0m10:11:19.454174 [debug] [ThreadPool]: On list_carburants: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "connection_name": "list_carburants"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m10:11:19.455805 [debug] [ThreadPool]: On list_carburants: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "connection_name": "list_carburants"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m10:11:19.457629 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m10:11:19.459767 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m10:11:19.872344 [debug] [ThreadPool]: SQL status: SELECT 6 in 0.413 seconds
+[0m10:11:19.873947 [debug] [ThreadPool]: SQL status: SELECT 6 in 0.417 seconds
+[0m10:11:19.881427 [debug] [ThreadPool]: On list_carburants: Close
+[0m10:11:19.886106 [debug] [ThreadPool]: On list_carburants: Close
+[0m10:11:19.901391 [debug] [ThreadPool]: Acquiring new postgres connection 'list_carburants_gold'
+[0m10:11:19.916699 [debug] [ThreadPool]: Using postgres connection "list_carburants_gold"
+[0m10:11:19.918818 [debug] [ThreadPool]: On list_carburants_gold: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "connection_name": "list_carburants_gold"} */
+select
+      'carburants' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'gold'
+    union all
+    select
+      'carburants' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'gold'
+    union all
+    select
+      'carburants' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'gold'
+    union all
+    select distinct
+     'carburants' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'gold'
+  
+[0m10:11:19.920824 [debug] [ThreadPool]: Acquiring new postgres connection 'list_carburants_silver'
+[0m10:11:19.921961 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m10:11:19.926943 [debug] [ThreadPool]: Using postgres connection "list_carburants_silver"
+[0m10:11:19.930160 [debug] [ThreadPool]: On list_carburants_silver: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "connection_name": "list_carburants_silver"} */
+select
+      'carburants' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'silver'
+    union all
+    select
+      'carburants' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'silver'
+    union all
+    select
+      'carburants' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'silver'
+    union all
+    select distinct
+     'carburants' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'silver'
+  
+[0m10:11:19.931626 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m10:11:20.133741 [debug] [ThreadPool]: SQL status: SELECT 3 in 0.212 seconds
+[0m10:11:20.136870 [debug] [ThreadPool]: On list_carburants_gold: ROLLBACK
+[0m10:11:20.137861 [debug] [ThreadPool]: SQL status: SELECT 2 in 0.206 seconds
+[0m10:11:20.141962 [debug] [ThreadPool]: On list_carburants_silver: ROLLBACK
+[0m10:11:20.142901 [debug] [ThreadPool]: On list_carburants_gold: Close
+[0m10:11:20.144871 [debug] [ThreadPool]: On list_carburants_silver: Close
+[0m10:11:20.161712 [debug] [MainThread]: Using postgres connection "master"
+[0m10:11:20.162871 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m10:11:20.164369 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m10:11:20.309676 [debug] [MainThread]: SQL status: SELECT 0 in 0.145 seconds
+[0m10:11:20.313596 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '8801b963-7bb9-46ca-8542-05ba2daa74f2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022934566F70>]}
+[0m10:11:20.315116 [debug] [MainThread]: On master: ROLLBACK
+[0m10:11:20.317844 [debug] [MainThread]: On master: COMMIT
+[0m10:11:20.319072 [debug] [MainThread]: Using postgres connection "master"
+[0m10:11:20.319771 [debug] [MainThread]: On master: COMMIT
+[0m10:11:20.320777 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m10:11:20.321450 [debug] [MainThread]: On master: Close
+[0m10:11:20.357413 [debug] [Thread-1 (]: Began running node model.projet_carburants.silver_prices
+[0m10:11:20.358897 [debug] [Thread-2 (]: Began running node model.projet_carburants.silver_stations
+[0m10:11:20.361567 [info ] [Thread-1 (]: 1 of 5 START sql table model silver.silver_prices .............................. [RUN]
+[0m10:11:20.364851 [debug] [Thread-1 (]: Acquiring new postgres connection 'model.projet_carburants.silver_prices'
+[0m10:11:20.363315 [info ] [Thread-2 (]: 2 of 5 START sql table model silver.silver_stations ............................ [RUN]
+[0m10:11:20.366161 [debug] [Thread-1 (]: Began compiling node model.projet_carburants.silver_prices
+[0m10:11:20.367536 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.projet_carburants.silver_stations'
+[0m10:11:20.389965 [debug] [Thread-2 (]: Began compiling node model.projet_carburants.silver_stations
+[0m10:11:20.399193 [debug] [Thread-1 (]: Writing injected SQL for node "model.projet_carburants.silver_prices"
+[0m10:11:20.415750 [debug] [Thread-2 (]: Writing injected SQL for node "model.projet_carburants.silver_stations"
+[0m10:11:20.423794 [debug] [Thread-2 (]: Began executing node model.projet_carburants.silver_stations
+[0m10:11:20.425034 [debug] [Thread-1 (]: Began executing node model.projet_carburants.silver_prices
+[0m10:11:20.870585 [debug] [Thread-2 (]: Writing runtime sql for node "model.projet_carburants.silver_stations"
+[0m10:11:20.872526 [debug] [Thread-1 (]: Writing runtime sql for node "model.projet_carburants.silver_prices"
+[0m10:11:20.886537 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.silver_stations"
+[0m10:11:20.889159 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_stations"} */
+
+  
+    
+
+  create  table "carburants"."silver"."silver_stations__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+with source_data as (
+    select
+        id,
+        snapshot_date,
+        nullif(trim(adresse), '') as adresse,
+        nullif(trim(ville), '') as ville,
+        nullif(trim(cp), '') as cp,
+        nullif(trim(departement), '') as departement,
+        nullif(trim(region), '') as region,
+        nullif(trim(code_departement), '') as code_departement,
+
+        -- Type de station (A = Autoroute, R = Route)
+        nullif(trim(pop), '') as type_station,
+
+        -- Services disponibles
+        nullif(trim(services_service), '') as services,
+
+        -- Coordonnées GPS nettoyées
+        case
+            when abs(cast(latitude as double precision)) > 1000
+                then cast(latitude as double precision) / 100000.0
+            else cast(latitude as double precision)
+        end as latitude,
+
+        case
+            when abs(cast(longitude as double precision)) > 1000
+                then cast(longitude as double precision) / 100000.0
+            else cast(longitude as double precision)
+        end as longitude,
+
+        nullif(trim(carburants_disponibles), '') as carburants_disponibles,
+        nullif(trim(horaires_automate_24_24), '') as horaires_automate_24_24,
+        gazole_prix, sp95_prix, sp98_prix, e10_prix, e85_prix, gplc_prix
+    from "carburants"."public"."carburants_raw"
+    where id is not null
+)
+
+-- Une seule ligne par station : la plus récente
+select distinct on (id)
+    id,
+    adresse,
+    ville,
+    cp,
+    departement,
+    region,
+    code_departement,
+    type_station,
+    services,
+    latitude,
+    longitude,
+    carburants_disponibles,
+    horaires_automate_24_24,
+    snapshot_date as derniere_vue,
+    current_timestamp as date_collecte
+from source_data
+where latitude is not null
+    and longitude is not null
+    and (
+        gazole_prix is not null
+        or sp95_prix is not null
+        or sp98_prix is not null
+        or e10_prix is not null
+        or e85_prix is not null
+        or gplc_prix is not null
+    )
+order by id, snapshot_date desc
+  );
+  
+[0m10:11:20.890844 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m10:11:20.899196 [debug] [Thread-1 (]: Using postgres connection "model.projet_carburants.silver_prices"
+[0m10:11:20.900588 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_prices"} */
+
+  
+    
+
+  create  table "carburants"."silver"."silver_prices__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'gazole' as carburant,
+    cast(gazole_prix as double precision) as prix,
+    cast(gazole_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where gazole_prix is not null
+
+union all
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'sp95' as carburant,
+    cast(sp95_prix as double precision) as prix,
+    cast(sp95_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where sp95_prix is not null
+
+union all
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'sp98' as carburant,
+    cast(sp98_prix as double precision) as prix,
+    cast(sp98_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where sp98_prix is not null
+
+union all
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'e10' as carburant,
+    cast(e10_prix as double precision) as prix,
+    cast(e10_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where e10_prix is not null
+
+union all
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'e85' as carburant,
+    cast(e85_prix as double precision) as prix,
+    cast(e85_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where e85_prix is not null
+
+union all
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'gplc' as carburant,
+    cast(gplc_prix as double precision) as prix,
+    cast(gplc_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where gplc_prix is not null
+
+
+  );
+  
+[0m10:11:20.902619 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m10:11:26.124742 [debug] [Thread-2 (]: SQL status: SELECT 9895 in 5.234 seconds
+[0m10:11:26.164843 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.silver_stations"
+[0m10:11:26.168032 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_stations"} */
+alter table "carburants"."silver"."silver_stations" rename to "silver_stations__dbt_backup"
+[0m10:11:26.180164 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.009 seconds
+[0m10:11:26.186665 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.silver_stations"
+[0m10:11:26.187904 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_stations"} */
+alter table "carburants"."silver"."silver_stations__dbt_tmp" rename to "silver_stations"
+[0m10:11:26.192201 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.003 seconds
+[0m10:11:26.264494 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: COMMIT
+[0m10:11:26.267045 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.silver_stations"
+[0m10:11:26.267994 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: COMMIT
+[0m10:11:26.274355 [debug] [Thread-2 (]: SQL status: COMMIT in 0.005 seconds
+[0m10:11:26.292149 [debug] [Thread-2 (]: Applying DROP to: "carburants"."silver"."silver_stations__dbt_backup"
+[0m10:11:26.310526 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.silver_stations"
+[0m10:11:26.312283 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_stations"} */
+drop table if exists "carburants"."silver"."silver_stations__dbt_backup" cascade
+[0m10:11:26.376085 [debug] [Thread-2 (]: SQL status: DROP TABLE in 0.063 seconds
+[0m10:11:26.386619 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: Close
+[0m10:11:26.402471 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '8801b963-7bb9-46ca-8542-05ba2daa74f2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000229342D3710>]}
+[0m10:11:26.404870 [info ] [Thread-2 (]: 2 of 5 OK created sql table model silver.silver_stations ....................... [[32mSELECT 9895[0m in 6.02s]
+[0m10:11:26.408732 [debug] [Thread-2 (]: Finished running node model.projet_carburants.silver_stations
+[0m10:11:37.074479 [debug] [Thread-1 (]: SQL status: SELECT 650869 in 16.172 seconds
+[0m10:11:37.084668 [debug] [Thread-1 (]: Using postgres connection "model.projet_carburants.silver_prices"
+[0m10:11:37.086513 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_prices"} */
+alter table "carburants"."silver"."silver_prices" rename to "silver_prices__dbt_backup"
+[0m10:11:37.089506 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.002 seconds
+[0m10:11:37.093833 [debug] [Thread-1 (]: Using postgres connection "model.projet_carburants.silver_prices"
+[0m10:11:37.094888 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_prices"} */
+alter table "carburants"."silver"."silver_prices__dbt_tmp" rename to "silver_prices"
+[0m10:11:37.098155 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.002 seconds
+[0m10:11:37.102842 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: COMMIT
+[0m10:11:37.104117 [debug] [Thread-1 (]: Using postgres connection "model.projet_carburants.silver_prices"
+[0m10:11:37.105529 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: COMMIT
+[0m10:11:37.109531 [debug] [Thread-1 (]: SQL status: COMMIT in 0.003 seconds
+[0m10:11:37.116096 [debug] [Thread-1 (]: Applying DROP to: "carburants"."silver"."silver_prices__dbt_backup"
+[0m10:11:37.119282 [debug] [Thread-1 (]: Using postgres connection "model.projet_carburants.silver_prices"
+[0m10:11:37.123774 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_prices"} */
+drop table if exists "carburants"."silver"."silver_prices__dbt_backup" cascade
+[0m10:11:37.151684 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.024 seconds
+[0m10:11:37.155740 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: Close
+[0m10:11:37.157497 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '8801b963-7bb9-46ca-8542-05ba2daa74f2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000229343FB070>]}
+[0m10:11:37.159458 [info ] [Thread-1 (]: 1 of 5 OK created sql table model silver.silver_prices ......................... [[32mSELECT 650869[0m in 16.79s]
+[0m10:11:37.166388 [debug] [Thread-1 (]: Finished running node model.projet_carburants.silver_prices
+[0m10:11:37.171715 [debug] [Thread-4 (]: Began running node model.projet_carburants.gold_stations_prices
+[0m10:11:37.173611 [debug] [Thread-3 (]: Began running node model.projet_carburants.gold_prix_quotidien_dept
+[0m10:11:37.174828 [debug] [Thread-2 (]: Began running node model.projet_carburants.gold_stats_region
+[0m10:11:37.177469 [info ] [Thread-4 (]: 4 of 5 START sql table model gold.gold_stations_prices ......................... [RUN]
+[0m10:11:37.184251 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.projet_carburants.gold_stations_prices'
+[0m10:11:37.185238 [debug] [Thread-4 (]: Began compiling node model.projet_carburants.gold_stations_prices
+[0m10:11:37.179084 [info ] [Thread-3 (]: 3 of 5 START sql table model gold.gold_prix_quotidien_dept ..................... [RUN]
+[0m10:11:37.192426 [debug] [Thread-4 (]: Writing injected SQL for node "model.projet_carburants.gold_stations_prices"
+[0m10:11:37.194305 [debug] [Thread-3 (]: Acquiring new postgres connection 'model.projet_carburants.gold_prix_quotidien_dept'
+[0m10:11:37.182241 [info ] [Thread-2 (]: 5 of 5 START sql table model gold.gold_stats_region ............................ [RUN]
+[0m10:11:37.201322 [debug] [Thread-3 (]: Began compiling node model.projet_carburants.gold_prix_quotidien_dept
+[0m10:11:37.205612 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.projet_carburants.silver_stations, now model.projet_carburants.gold_stats_region)
+[0m10:11:37.220650 [debug] [Thread-3 (]: Writing injected SQL for node "model.projet_carburants.gold_prix_quotidien_dept"
+[0m10:11:37.226291 [debug] [Thread-4 (]: Began executing node model.projet_carburants.gold_stations_prices
+[0m10:11:37.224642 [debug] [Thread-2 (]: Began compiling node model.projet_carburants.gold_stats_region
+[0m10:11:37.259353 [debug] [Thread-2 (]: Writing injected SQL for node "model.projet_carburants.gold_stats_region"
+[0m10:11:37.265847 [debug] [Thread-4 (]: Writing runtime sql for node "model.projet_carburants.gold_stations_prices"
+[0m10:11:37.268261 [debug] [Thread-3 (]: Began executing node model.projet_carburants.gold_prix_quotidien_dept
+[0m10:11:37.276035 [debug] [Thread-3 (]: Writing runtime sql for node "model.projet_carburants.gold_prix_quotidien_dept"
+[0m10:11:37.281841 [debug] [Thread-4 (]: Using postgres connection "model.projet_carburants.gold_stations_prices"
+[0m10:11:37.284716 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stations_prices"} */
+
+  
+    
+
+  create  table "carburants"."gold"."gold_stations_prices__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+select
+    s.id,
+    s.adresse,
+    s.ville,
+    s.cp,
+    s.departement,
+    s.region,
+    s.code_departement,
+    s.type_station,
+    s.services,
+    s.latitude,
+    s.longitude,
+    p.carburant,
+    p.prix,
+    p.date_maj,
+    p.snapshot_date,
+    s.date_collecte
+from "carburants"."silver"."silver_stations" s
+inner join "carburants"."silver"."silver_prices" p
+    on s.id = p.station_id
+  );
+  
+[0m10:11:37.286421 [debug] [Thread-2 (]: Began executing node model.projet_carburants.gold_stats_region
+[0m10:11:37.287808 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m10:11:37.295355 [debug] [Thread-2 (]: Writing runtime sql for node "model.projet_carburants.gold_stats_region"
+[0m10:11:37.303667 [debug] [Thread-3 (]: Using postgres connection "model.projet_carburants.gold_prix_quotidien_dept"
+[0m10:11:37.305734 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_prix_quotidien_dept"} */
+
+  
+    
+
+  create  table "carburants"."gold"."gold_prix_quotidien_dept__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+-- Une ligne par jour x département x carburant : la série temporelle du projet
+select
+    p.snapshot_date,
+    s.code_departement,
+    s.departement,
+    s.region,
+    p.carburant,
+    count(distinct s.id) as nb_stations,
+    round(avg(p.prix)::numeric, 4) as prix_moyen,
+    round((percentile_cont(0.5) within group (order by p.prix))::numeric, 4) as prix_median
+from "carburants"."silver"."silver_stations" s
+inner join "carburants"."silver"."silver_prices" p
+    on s.id = p.station_id
+where p.prix between 0.5 and 4  -- écarte les prix aberrants
+group by
+    p.snapshot_date,
+    s.code_departement,
+    s.departement,
+    s.region,
+    p.carburant
+  );
+  
+[0m10:11:37.319678 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.gold_stats_region"
+[0m10:11:37.320938 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m10:11:37.323867 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stats_region"} */
+
+  
+    
+
+  create  table "carburants"."gold"."gold_stats_region__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+select
+    p.snapshot_date,
+    s.region,
+    s.departement,
+    s.code_departement,
+    s.type_station,
+    p.carburant,
+    count(distinct s.id) as nb_stations,
+    round(avg(p.prix)::numeric, 3) as prix_moyen,
+    min(p.prix) as prix_min,
+    max(p.prix) as prix_max
+from "carburants"."silver"."silver_stations" s
+inner join "carburants"."silver"."silver_prices" p
+    on s.id = p.station_id
+group by
+    p.snapshot_date,
+    s.region,
+    s.departement,
+    s.code_departement,
+    s.type_station,
+    p.carburant
+  );
+  
+[0m10:11:37.325522 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m10:11:47.927255 [debug] [Thread-2 (]: SQL status: SELECT 20320 in 10.602 seconds
+[0m10:11:47.934933 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.gold_stats_region"
+[0m10:11:47.935999 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stats_region"} */
+alter table "carburants"."gold"."gold_stats_region" rename to "gold_stats_region__dbt_backup"
+[0m10:11:47.944514 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.007 seconds
+[0m10:11:47.949770 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.gold_stats_region"
+[0m10:11:47.950701 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stats_region"} */
+alter table "carburants"."gold"."gold_stats_region__dbt_tmp" rename to "gold_stats_region"
+[0m10:11:47.954841 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.002 seconds
+[0m10:11:47.959263 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: COMMIT
+[0m10:11:47.960542 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.gold_stats_region"
+[0m10:11:47.961884 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: COMMIT
+[0m10:11:47.984449 [debug] [Thread-2 (]: SQL status: COMMIT in 0.021 seconds
+[0m10:11:47.989967 [debug] [Thread-2 (]: Applying DROP to: "carburants"."gold"."gold_stats_region__dbt_backup"
+[0m10:11:47.991918 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.gold_stats_region"
+[0m10:11:47.993071 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stats_region"} */
+drop table if exists "carburants"."gold"."gold_stats_region__dbt_backup" cascade
+[0m10:11:48.029130 [debug] [Thread-2 (]: SQL status: DROP TABLE in 0.035 seconds
+[0m10:11:48.033282 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: Close
+[0m10:11:48.035464 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '8801b963-7bb9-46ca-8542-05ba2daa74f2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022934796B70>]}
+[0m10:11:48.046147 [info ] [Thread-2 (]: 5 of 5 OK created sql table model gold.gold_stats_region ....................... [[32mSELECT 20320[0m in 10.83s]
+[0m10:11:48.051364 [debug] [Thread-2 (]: Finished running node model.projet_carburants.gold_stats_region
+[0m10:11:48.865994 [debug] [Thread-3 (]: SQL status: SELECT 12053 in 11.545 seconds
+[0m10:11:48.875418 [debug] [Thread-3 (]: Using postgres connection "model.projet_carburants.gold_prix_quotidien_dept"
+[0m10:11:48.878783 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_prix_quotidien_dept"} */
+alter table "carburants"."gold"."gold_prix_quotidien_dept" rename to "gold_prix_quotidien_dept__dbt_backup"
+[0m10:11:48.883929 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.003 seconds
+[0m10:11:48.894903 [debug] [Thread-3 (]: Using postgres connection "model.projet_carburants.gold_prix_quotidien_dept"
+[0m10:11:48.897375 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_prix_quotidien_dept"} */
+alter table "carburants"."gold"."gold_prix_quotidien_dept__dbt_tmp" rename to "gold_prix_quotidien_dept"
+[0m10:11:48.902336 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.003 seconds
+[0m10:11:48.913155 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: COMMIT
+[0m10:11:48.914659 [debug] [Thread-3 (]: Using postgres connection "model.projet_carburants.gold_prix_quotidien_dept"
+[0m10:11:48.916159 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: COMMIT
+[0m10:11:48.946402 [debug] [Thread-3 (]: SQL status: COMMIT in 0.029 seconds
+[0m10:11:48.950765 [debug] [Thread-3 (]: Applying DROP to: "carburants"."gold"."gold_prix_quotidien_dept__dbt_backup"
+[0m10:11:48.952755 [debug] [Thread-3 (]: Using postgres connection "model.projet_carburants.gold_prix_quotidien_dept"
+[0m10:11:48.955683 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_prix_quotidien_dept"} */
+drop table if exists "carburants"."gold"."gold_prix_quotidien_dept__dbt_backup" cascade
+[0m10:11:48.983090 [debug] [Thread-3 (]: SQL status: DROP TABLE in 0.026 seconds
+[0m10:11:48.987636 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: Close
+[0m10:11:48.994341 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '8801b963-7bb9-46ca-8542-05ba2daa74f2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000229347B6050>]}
+[0m10:11:48.996696 [info ] [Thread-3 (]: 3 of 5 OK created sql table model gold.gold_prix_quotidien_dept ................ [[32mSELECT 12053[0m in 11.80s]
+[0m10:11:49.002879 [debug] [Thread-3 (]: Finished running node model.projet_carburants.gold_prix_quotidien_dept
+[0m10:11:52.473683 [debug] [Thread-4 (]: SQL status: SELECT 650869 in 15.186 seconds
+[0m10:11:52.484861 [debug] [Thread-4 (]: Using postgres connection "model.projet_carburants.gold_stations_prices"
+[0m10:11:52.487154 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stations_prices"} */
+alter table "carburants"."gold"."gold_stations_prices" rename to "gold_stations_prices__dbt_backup"
+[0m10:11:52.489921 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m10:11:52.497156 [debug] [Thread-4 (]: Using postgres connection "model.projet_carburants.gold_stations_prices"
+[0m10:11:52.498846 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stations_prices"} */
+alter table "carburants"."gold"."gold_stations_prices__dbt_tmp" rename to "gold_stations_prices"
+[0m10:11:52.502344 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.002 seconds
+[0m10:11:52.507127 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: COMMIT
+[0m10:11:52.508731 [debug] [Thread-4 (]: Using postgres connection "model.projet_carburants.gold_stations_prices"
+[0m10:11:52.510276 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: COMMIT
+[0m10:11:52.552893 [debug] [Thread-4 (]: SQL status: COMMIT in 0.041 seconds
+[0m10:11:52.558013 [debug] [Thread-4 (]: Applying DROP to: "carburants"."gold"."gold_stations_prices__dbt_backup"
+[0m10:11:52.561920 [debug] [Thread-4 (]: Using postgres connection "model.projet_carburants.gold_stations_prices"
+[0m10:11:52.563267 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stations_prices"} */
+drop table if exists "carburants"."gold"."gold_stations_prices__dbt_backup" cascade
+[0m10:11:52.628481 [debug] [Thread-4 (]: SQL status: DROP TABLE in 0.063 seconds
+[0m10:11:52.638780 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: Close
+[0m10:11:52.644497 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '8801b963-7bb9-46ca-8542-05ba2daa74f2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000229343CEC10>]}
+[0m10:11:52.646929 [info ] [Thread-4 (]: 4 of 5 OK created sql table model gold.gold_stations_prices .................... [[32mSELECT 650869[0m in 15.46s]
+[0m10:11:52.649937 [debug] [Thread-4 (]: Finished running node model.projet_carburants.gold_stations_prices
+[0m10:11:52.669612 [debug] [MainThread]: On master: COMMIT
+[0m10:11:52.678994 [debug] [MainThread]: Using postgres connection "master"
+[0m10:11:52.683302 [debug] [MainThread]: On master: COMMIT
+[0m10:11:52.685586 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m10:11:52.804738 [debug] [MainThread]: SQL status: COMMIT in 0.119 seconds
+[0m10:11:52.806039 [debug] [MainThread]: On master: Close
+[0m10:11:52.808522 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m10:11:52.809436 [debug] [MainThread]: Connection 'list_carburants' was properly closed.
+[0m10:11:52.809912 [debug] [MainThread]: Connection 'list_carburants' was properly closed.
+[0m10:11:52.810340 [debug] [MainThread]: Connection 'list_carburants_gold' was properly closed.
+[0m10:11:52.810772 [debug] [MainThread]: Connection 'list_carburants_silver' was properly closed.
+[0m10:11:52.811214 [debug] [MainThread]: Connection 'model.projet_carburants.silver_prices' was properly closed.
+[0m10:11:52.811686 [debug] [MainThread]: Connection 'model.projet_carburants.gold_stats_region' was properly closed.
+[0m10:11:52.812337 [debug] [MainThread]: Connection 'model.projet_carburants.gold_stations_prices' was properly closed.
+[0m10:11:52.812999 [debug] [MainThread]: Connection 'model.projet_carburants.gold_prix_quotidien_dept' was properly closed.
+[0m10:11:52.814980 [info ] [MainThread]: 
+[0m10:11:52.819859 [info ] [MainThread]: Finished running 5 table models in 0 hours 0 minutes and 34.39 seconds (34.39s).
+[0m10:11:52.825583 [debug] [MainThread]: Command end result
+[0m10:11:52.962659 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\manifest.json
+[0m10:11:52.997920 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\semantic_manifest.json
+[0m10:11:53.013926 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\osi_document.json
+[0m10:11:53.108772 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\run_results.json
+[0m10:11:53.110146 [info ] [MainThread]: 
+[0m10:11:53.124199 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m10:11:53.141225 [info ] [MainThread]: 
+[0m10:11:53.230339 [info ] [MainThread]: Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=5
+[0m10:11:53.397388 [debug] [MainThread]: Command `dbt run` succeeded at 10:11:53.395966 after 44.17 seconds
+[0m10:11:53.401794 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022934408AD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022933A39670>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000229345DBD70>]}
+[0m10:11:53.404375 [debug] [MainThread]: Flushing usage events
+[0m10:11:55.540396 [debug] [MainThread]: An error was encountered while trying to flush usage events
+==================== 2026-11-22T12:44:12.250317Z | 01a20349-1670-7993-b570-e97e445e4126 ====================
+12:44:37.515284 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [25.3s]
+==================== 2026-11-22T12:44:55.811015Z | 01a20349-c44b-7ce2-81a7-52e105a26d95 ====================
+12:45:16.158799 [info ]: 
+==================== Execution Summary =====================
+Finished 'internal' successfully [20.3s]
+[0m14:31:40.358124 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B688A1E80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B6B097ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B6B097890>]}
+
+
+============================== 14:31:40.378200 | 02b9b58d-81dc-49bb-b0d9-f50880c64b48 ==============================
+[0m14:31:40.378200 [info ] [MainThread]: Running with dbt=1.12.0
+[0m14:31:40.379669 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\ishimwe elodie\\.dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt run', 'log_path': 'C:\\Users\\ishimwe elodie\\Desktop\\Luminy\\Nouveau dossier\\projet-carburants\\dbt_carburants\\logs'}
+[0m14:31:41.465890 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '02b9b58d-81dc-49bb-b0d9-f50880c64b48', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B68FE9940>]}
+[0m14:31:41.659573 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '02b9b58d-81dc-49bb-b0d9-f50880c64b48', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B66E2D6A0>]}
+[0m14:31:41.662697 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m14:31:42.823537 [debug] [MainThread]: checksum: f2b7e952cbd10a45fd095afc2a910c2b1a575737220b2096ff63b1100c995e18, vars: {}, profile: dbt_carburants, target: dev, version: 1.12.0
+[0m14:31:43.614176 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:31:43.615076 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m14:31:43.615743 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:31:43.657148 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '02b9b58d-81dc-49bb-b0d9-f50880c64b48', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B6B76E350>]}
+[0m14:31:44.052628 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\manifest.json
+[0m14:31:44.064599 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\semantic_manifest.json
+[0m14:31:44.265766 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\osi_document.json
+[0m14:31:44.357407 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '02b9b58d-81dc-49bb-b0d9-f50880c64b48', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B6B6AE7B0>]}
+[0m14:31:44.358733 [info ] [MainThread]: Found 5 models, 3 data tests, 1 source, 478 macros
+[0m14:31:44.360287 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '02b9b58d-81dc-49bb-b0d9-f50880c64b48', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B6B73B850>]}
+[0m14:31:44.363695 [info ] [MainThread]: 
+[0m14:31:44.364669 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m14:31:44.365921 [info ] [MainThread]: 
+[0m14:31:44.368665 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m14:31:44.379800 [debug] [ThreadPool]: Acquiring new postgres connection 'list_carburants'
+[0m14:31:44.389487 [debug] [ThreadPool]: Acquiring new postgres connection 'list_carburants'
+[0m14:31:45.061626 [debug] [ThreadPool]: Using postgres connection "list_carburants"
+[0m14:31:45.062841 [debug] [ThreadPool]: Using postgres connection "list_carburants"
+[0m14:31:45.063830 [debug] [ThreadPool]: On list_carburants: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "connection_name": "list_carburants"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m14:31:45.065000 [debug] [ThreadPool]: On list_carburants: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "connection_name": "list_carburants"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m14:31:45.066809 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:31:45.068157 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:31:45.182919 [debug] [ThreadPool]: SQL status: SELECT 6 in 0.115 seconds
+[0m14:31:45.183669 [debug] [ThreadPool]: SQL status: SELECT 6 in 0.117 seconds
+[0m14:31:45.185775 [debug] [ThreadPool]: On list_carburants: Close
+[0m14:31:45.188472 [debug] [ThreadPool]: On list_carburants: Close
+[0m14:31:45.193643 [debug] [ThreadPool]: Acquiring new postgres connection 'list_carburants_gold'
+[0m14:31:45.208003 [debug] [ThreadPool]: Using postgres connection "list_carburants_gold"
+[0m14:31:45.208985 [debug] [ThreadPool]: Acquiring new postgres connection 'list_carburants_silver'
+[0m14:31:45.209677 [debug] [ThreadPool]: On list_carburants_gold: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "connection_name": "list_carburants_gold"} */
+select
+      'carburants' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'gold'
+    union all
+    select
+      'carburants' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'gold'
+    union all
+    select
+      'carburants' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'gold'
+    union all
+    select distinct
+     'carburants' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'gold'
+  
+[0m14:31:45.211836 [debug] [ThreadPool]: Using postgres connection "list_carburants_silver"
+[0m14:31:45.212831 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:31:45.213667 [debug] [ThreadPool]: On list_carburants_silver: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "connection_name": "list_carburants_silver"} */
+select
+      'carburants' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'silver'
+    union all
+    select
+      'carburants' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'silver'
+    union all
+    select
+      'carburants' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'silver'
+    union all
+    select distinct
+     'carburants' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'silver'
+  
+[0m14:31:45.215051 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:31:45.351790 [debug] [ThreadPool]: SQL status: SELECT 2 in 0.137 seconds
+[0m14:31:45.352464 [debug] [ThreadPool]: SQL status: SELECT 3 in 0.140 seconds
+[0m14:31:45.354375 [debug] [ThreadPool]: On list_carburants_silver: ROLLBACK
+[0m14:31:45.356239 [debug] [ThreadPool]: On list_carburants_gold: ROLLBACK
+[0m14:31:45.357483 [debug] [ThreadPool]: On list_carburants_gold: Close
+[0m14:31:45.358130 [debug] [ThreadPool]: On list_carburants_silver: Close
+[0m14:31:45.370912 [debug] [MainThread]: Using postgres connection "master"
+[0m14:31:45.371667 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m14:31:45.372455 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:31:45.477215 [debug] [MainThread]: SQL status: SELECT 0 in 0.105 seconds
+[0m14:31:45.479415 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '02b9b58d-81dc-49bb-b0d9-f50880c64b48', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B6BA172B0>]}
+[0m14:31:45.480362 [debug] [MainThread]: On master: ROLLBACK
+[0m14:31:45.482499 [debug] [MainThread]: On master: COMMIT
+[0m14:31:45.483860 [debug] [MainThread]: Using postgres connection "master"
+[0m14:31:45.484612 [debug] [MainThread]: On master: COMMIT
+[0m14:31:45.486160 [debug] [MainThread]: SQL status: COMMIT in 0.001 seconds
+[0m14:31:45.487176 [debug] [MainThread]: On master: Close
+[0m14:31:45.510715 [debug] [Thread-1 (]: Began running node model.projet_carburants.silver_prices
+[0m14:31:45.511819 [debug] [Thread-2 (]: Began running node model.projet_carburants.silver_stations
+[0m14:31:45.514381 [info ] [Thread-1 (]: 1 of 5 START sql table model silver.silver_prices .............................. [RUN]
+[0m14:31:45.521779 [debug] [Thread-1 (]: Acquiring new postgres connection 'model.projet_carburants.silver_prices'
+[0m14:31:45.519711 [info ] [Thread-2 (]: 2 of 5 START sql table model silver.silver_stations ............................ [RUN]
+[0m14:31:45.523480 [debug] [Thread-1 (]: Began compiling node model.projet_carburants.silver_prices
+[0m14:31:45.525148 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.projet_carburants.silver_stations'
+[0m14:31:45.557281 [debug] [Thread-1 (]: Writing injected SQL for node "model.projet_carburants.silver_prices"
+[0m14:31:45.559240 [debug] [Thread-2 (]: Began compiling node model.projet_carburants.silver_stations
+[0m14:31:45.568308 [debug] [Thread-2 (]: Writing injected SQL for node "model.projet_carburants.silver_stations"
+[0m14:31:45.574019 [debug] [Thread-1 (]: Began executing node model.projet_carburants.silver_prices
+[0m14:31:45.596463 [debug] [Thread-2 (]: Began executing node model.projet_carburants.silver_stations
+[0m14:31:45.715328 [debug] [Thread-2 (]: Writing runtime sql for node "model.projet_carburants.silver_stations"
+[0m14:31:45.723176 [debug] [Thread-1 (]: Writing runtime sql for node "model.projet_carburants.silver_prices"
+[0m14:31:45.726523 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.silver_stations"
+[0m14:31:45.727637 [debug] [Thread-1 (]: Using postgres connection "model.projet_carburants.silver_prices"
+[0m14:31:45.728695 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_stations"} */
+
+  
+    
+
+  create  table "carburants"."silver"."silver_stations__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+with source_data as (
+    select
+        id,
+        snapshot_date,
+        nullif(trim(adresse), '') as adresse,
+        nullif(trim(ville), '') as ville,
+        nullif(trim(cp), '') as cp,
+        nullif(trim(departement), '') as departement,
+        nullif(trim(region), '') as region,
+        nullif(trim(code_departement), '') as code_departement,
+
+        -- Type de station (A = Autoroute, R = Route)
+        nullif(trim(pop), '') as type_station,
+
+        -- Services disponibles
+        nullif(trim(services_service), '') as services,
+
+        -- Coordonnées GPS nettoyées
+        case
+            when abs(cast(latitude as double precision)) > 1000
+                then cast(latitude as double precision) / 100000.0
+            else cast(latitude as double precision)
+        end as latitude,
+
+        case
+            when abs(cast(longitude as double precision)) > 1000
+                then cast(longitude as double precision) / 100000.0
+            else cast(longitude as double precision)
+        end as longitude,
+
+        nullif(trim(carburants_disponibles), '') as carburants_disponibles,
+        nullif(trim(horaires_automate_24_24), '') as horaires_automate_24_24,
+        gazole_prix, sp95_prix, sp98_prix, e10_prix, e85_prix, gplc_prix
+    from "carburants"."public"."carburants_raw"
+    where id is not null
+)
+
+-- Une seule ligne par station : la plus récente
+select distinct on (id)
+    id,
+    adresse,
+    ville,
+    cp,
+    departement,
+    region,
+    code_departement,
+    type_station,
+    services,
+    latitude,
+    longitude,
+    carburants_disponibles,
+    horaires_automate_24_24,
+    snapshot_date as derniere_vue,
+    current_timestamp as date_collecte
+from source_data
+where latitude is not null
+    and longitude is not null
+    and (
+        gazole_prix is not null
+        or sp95_prix is not null
+        or sp98_prix is not null
+        or e10_prix is not null
+        or e85_prix is not null
+        or gplc_prix is not null
+    )
+order by id, snapshot_date desc
+  );
+  
+[0m14:31:45.730005 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_prices"} */
+
+  
+    
+
+  create  table "carburants"."silver"."silver_prices__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'gazole' as carburant,
+    cast(gazole_prix as double precision) as prix,
+    cast(gazole_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where gazole_prix is not null
+
+union all
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'sp95' as carburant,
+    cast(sp95_prix as double precision) as prix,
+    cast(sp95_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where sp95_prix is not null
+
+union all
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'sp98' as carburant,
+    cast(sp98_prix as double precision) as prix,
+    cast(sp98_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where sp98_prix is not null
+
+union all
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'e10' as carburant,
+    cast(e10_prix as double precision) as prix,
+    cast(e10_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where e10_prix is not null
+
+union all
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'e85' as carburant,
+    cast(e85_prix as double precision) as prix,
+    cast(e85_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where e85_prix is not null
+
+union all
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'gplc' as carburant,
+    cast(gplc_prix as double precision) as prix,
+    cast(gplc_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where gplc_prix is not null
+
+
+  );
+  
+[0m14:31:45.731252 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m14:31:45.733841 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m14:31:51.086155 [debug] [Thread-2 (]: SQL status: SELECT 9916 in 5.355 seconds
+[0m14:31:51.104661 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.silver_stations"
+[0m14:31:51.105622 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_stations"} */
+alter table "carburants"."silver"."silver_stations" rename to "silver_stations__dbt_backup"
+[0m14:31:51.113620 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.007 seconds
+[0m14:31:51.119157 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.silver_stations"
+[0m14:31:51.120425 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_stations"} */
+alter table "carburants"."silver"."silver_stations__dbt_tmp" rename to "silver_stations"
+[0m14:31:51.156621 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.035 seconds
+[0m14:31:51.193086 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: COMMIT
+[0m14:31:51.194469 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.silver_stations"
+[0m14:31:51.195500 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: COMMIT
+[0m14:31:51.201578 [debug] [Thread-2 (]: SQL status: COMMIT in 0.005 seconds
+[0m14:31:51.213836 [debug] [Thread-2 (]: Applying DROP to: "carburants"."silver"."silver_stations__dbt_backup"
+[0m14:31:51.224904 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.silver_stations"
+[0m14:31:51.226212 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_stations"} */
+drop table if exists "carburants"."silver"."silver_stations__dbt_backup" cascade
+[0m14:31:51.274628 [debug] [Thread-2 (]: SQL status: DROP TABLE in 0.047 seconds
+[0m14:31:51.280473 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: Close
+[0m14:31:51.288241 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '02b9b58d-81dc-49bb-b0d9-f50880c64b48', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B6B783950>]}
+[0m14:31:51.289649 [info ] [Thread-2 (]: 2 of 5 OK created sql table model silver.silver_stations ....................... [[32mSELECT 9916[0m in 5.76s]
+[0m14:31:51.291543 [debug] [Thread-2 (]: Finished running node model.projet_carburants.silver_stations
+[0m14:32:10.584987 [debug] [Thread-1 (]: SQL status: SELECT 1189491 in 24.839 seconds
+[0m14:32:10.652459 [debug] [Thread-1 (]: Using postgres connection "model.projet_carburants.silver_prices"
+[0m14:32:10.654302 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_prices"} */
+alter table "carburants"."silver"."silver_prices" rename to "silver_prices__dbt_backup"
+[0m14:32:10.662994 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.007 seconds
+[0m14:32:10.668016 [debug] [Thread-1 (]: Using postgres connection "model.projet_carburants.silver_prices"
+[0m14:32:10.668999 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_prices"} */
+alter table "carburants"."silver"."silver_prices__dbt_tmp" rename to "silver_prices"
+[0m14:32:10.673581 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.003 seconds
+[0m14:32:10.681987 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: COMMIT
+[0m14:32:10.682901 [debug] [Thread-1 (]: Using postgres connection "model.projet_carburants.silver_prices"
+[0m14:32:10.683745 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: COMMIT
+[0m14:32:10.690043 [debug] [Thread-1 (]: SQL status: COMMIT in 0.005 seconds
+[0m14:32:10.696341 [debug] [Thread-1 (]: Applying DROP to: "carburants"."silver"."silver_prices__dbt_backup"
+[0m14:32:10.698501 [debug] [Thread-1 (]: Using postgres connection "model.projet_carburants.silver_prices"
+[0m14:32:10.699320 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_prices"} */
+drop table if exists "carburants"."silver"."silver_prices__dbt_backup" cascade
+[0m14:32:10.763785 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.064 seconds
+[0m14:32:10.769273 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: Close
+[0m14:32:10.776268 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '02b9b58d-81dc-49bb-b0d9-f50880c64b48', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B6B8AB750>]}
+[0m14:32:10.784884 [info ] [Thread-1 (]: 1 of 5 OK created sql table model silver.silver_prices ......................... [[32mSELECT 1189491[0m in 25.25s]
+[0m14:32:10.788946 [debug] [Thread-1 (]: Finished running node model.projet_carburants.silver_prices
+[0m14:32:10.813764 [debug] [Thread-4 (]: Began running node model.projet_carburants.gold_stations_prices
+[0m14:32:10.823246 [debug] [Thread-3 (]: Began running node model.projet_carburants.gold_prix_quotidien_dept
+[0m14:32:10.829903 [debug] [Thread-2 (]: Began running node model.projet_carburants.gold_stats_region
+[0m14:32:10.819688 [info ] [Thread-4 (]: 4 of 5 START sql table model gold.gold_stations_prices ......................... [RUN]
+[0m14:32:10.837649 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.projet_carburants.gold_stations_prices'
+[0m14:32:10.826606 [info ] [Thread-3 (]: 3 of 5 START sql table model gold.gold_prix_quotidien_dept ..................... [RUN]
+[0m14:32:10.840575 [debug] [Thread-4 (]: Began compiling node model.projet_carburants.gold_stations_prices
+[0m14:32:10.843515 [debug] [Thread-3 (]: Acquiring new postgres connection 'model.projet_carburants.gold_prix_quotidien_dept'
+[0m14:32:10.833302 [info ] [Thread-2 (]: 5 of 5 START sql table model gold.gold_stats_region ............................ [RUN]
+[0m14:32:10.859939 [debug] [Thread-3 (]: Began compiling node model.projet_carburants.gold_prix_quotidien_dept
+[0m14:32:10.870834 [debug] [Thread-4 (]: Writing injected SQL for node "model.projet_carburants.gold_stations_prices"
+[0m14:32:10.874367 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.projet_carburants.silver_stations, now model.projet_carburants.gold_stats_region)
+[0m14:32:10.882011 [debug] [Thread-3 (]: Writing injected SQL for node "model.projet_carburants.gold_prix_quotidien_dept"
+[0m14:32:10.883856 [debug] [Thread-2 (]: Began compiling node model.projet_carburants.gold_stats_region
+[0m14:32:10.898275 [debug] [Thread-2 (]: Writing injected SQL for node "model.projet_carburants.gold_stats_region"
+[0m14:32:10.900603 [debug] [Thread-4 (]: Began executing node model.projet_carburants.gold_stations_prices
+[0m14:32:10.908339 [debug] [Thread-4 (]: Writing runtime sql for node "model.projet_carburants.gold_stations_prices"
+[0m14:32:10.913648 [debug] [Thread-2 (]: Began executing node model.projet_carburants.gold_stats_region
+[0m14:32:10.920713 [debug] [Thread-2 (]: Writing runtime sql for node "model.projet_carburants.gold_stats_region"
+[0m14:32:10.921928 [debug] [Thread-3 (]: Began executing node model.projet_carburants.gold_prix_quotidien_dept
+[0m14:32:10.926405 [debug] [Thread-3 (]: Writing runtime sql for node "model.projet_carburants.gold_prix_quotidien_dept"
+[0m14:32:10.927641 [debug] [Thread-4 (]: Using postgres connection "model.projet_carburants.gold_stations_prices"
+[0m14:32:10.930011 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stations_prices"} */
+
+  
+    
+
+  create  table "carburants"."gold"."gold_stations_prices__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+select
+    s.id,
+    s.adresse,
+    s.ville,
+    s.cp,
+    s.departement,
+    s.region,
+    s.code_departement,
+    s.type_station,
+    s.services,
+    s.latitude,
+    s.longitude,
+    p.carburant,
+    p.prix,
+    p.date_maj,
+    p.snapshot_date,
+    s.date_collecte
+from "carburants"."silver"."silver_stations" s
+inner join "carburants"."silver"."silver_prices" p
+    on s.id = p.station_id
+  );
+  
+[0m14:32:10.932387 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m14:32:10.935756 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.gold_stats_region"
+[0m14:32:10.936761 [debug] [Thread-3 (]: Using postgres connection "model.projet_carburants.gold_prix_quotidien_dept"
+[0m14:32:10.938108 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stats_region"} */
+
+  
+    
+
+  create  table "carburants"."gold"."gold_stats_region__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+select
+    p.snapshot_date,
+    s.region,
+    s.departement,
+    s.code_departement,
+    s.type_station,
+    p.carburant,
+    count(distinct s.id) as nb_stations,
+    round(avg(p.prix)::numeric, 3) as prix_moyen,
+    min(p.prix) as prix_min,
+    max(p.prix) as prix_max
+from "carburants"."silver"."silver_stations" s
+inner join "carburants"."silver"."silver_prices" p
+    on s.id = p.station_id
+group by
+    p.snapshot_date,
+    s.region,
+    s.departement,
+    s.code_departement,
+    s.type_station,
+    p.carburant
+  );
+  
+[0m14:32:10.940130 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_prix_quotidien_dept"} */
+
+  
+    
+
+  create  table "carburants"."gold"."gold_prix_quotidien_dept__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+-- Une ligne par jour x département x carburant : la série temporelle du projet
+select
+    p.snapshot_date,
+    s.code_departement,
+    s.departement,
+    s.region,
+    p.carburant,
+    count(distinct s.id) as nb_stations,
+    round(avg(p.prix)::numeric, 4) as prix_moyen,
+    round((percentile_cont(0.5) within group (order by p.prix))::numeric, 4) as prix_median
+from "carburants"."silver"."silver_stations" s
+inner join "carburants"."silver"."silver_prices" p
+    on s.id = p.station_id
+where p.prix between 0.5 and 4  -- écarte les prix aberrants
+group by
+    p.snapshot_date,
+    s.code_departement,
+    s.departement,
+    s.region,
+    p.carburant
+  );
+  
+[0m14:32:10.941255 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m14:32:10.942183 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m14:32:26.698546 [debug] [Thread-2 (]: SQL status: SELECT 36784 in 15.747 seconds
+[0m14:32:26.767220 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.gold_stats_region"
+[0m14:32:26.769785 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stats_region"} */
+alter table "carburants"."gold"."gold_stats_region" rename to "gold_stats_region__dbt_backup"
+[0m14:32:26.789300 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.016 seconds
+[0m14:32:26.799661 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.gold_stats_region"
+[0m14:32:26.801070 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stats_region"} */
+alter table "carburants"."gold"."gold_stats_region__dbt_tmp" rename to "gold_stats_region"
+[0m14:32:26.806530 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.003 seconds
+[0m14:32:26.820889 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: COMMIT
+[0m14:32:26.824535 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.gold_stats_region"
+[0m14:32:26.828108 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: COMMIT
+[0m14:32:27.126073 [debug] [Thread-2 (]: SQL status: COMMIT in 0.293 seconds
+[0m14:32:27.136063 [debug] [Thread-2 (]: Applying DROP to: "carburants"."gold"."gold_stats_region__dbt_backup"
+[0m14:32:27.142024 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.gold_stats_region"
+[0m14:32:27.143718 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stats_region"} */
+drop table if exists "carburants"."gold"."gold_stats_region__dbt_backup" cascade
+[0m14:32:27.186487 [debug] [Thread-2 (]: SQL status: DROP TABLE in 0.039 seconds
+[0m14:32:27.193703 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: Close
+[0m14:32:27.207019 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '02b9b58d-81dc-49bb-b0d9-f50880c64b48', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B6BC4E0D0>]}
+[0m14:32:27.217467 [info ] [Thread-2 (]: 5 of 5 OK created sql table model gold.gold_stats_region ....................... [[32mSELECT 36784[0m in 16.33s]
+[0m14:32:27.234822 [debug] [Thread-2 (]: Finished running node model.projet_carburants.gold_stats_region
+[0m14:32:35.996125 [debug] [Thread-3 (]: SQL status: SELECT 21824 in 25.044 seconds
+[0m14:32:36.055442 [debug] [Thread-3 (]: Using postgres connection "model.projet_carburants.gold_prix_quotidien_dept"
+[0m14:32:36.058172 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_prix_quotidien_dept"} */
+alter table "carburants"."gold"."gold_prix_quotidien_dept" rename to "gold_prix_quotidien_dept__dbt_backup"
+[0m14:32:36.081047 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.021 seconds
+[0m14:32:36.087169 [debug] [Thread-3 (]: Using postgres connection "model.projet_carburants.gold_prix_quotidien_dept"
+[0m14:32:36.088072 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_prix_quotidien_dept"} */
+alter table "carburants"."gold"."gold_prix_quotidien_dept__dbt_tmp" rename to "gold_prix_quotidien_dept"
+[0m14:32:36.098213 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.009 seconds
+[0m14:32:36.109907 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: COMMIT
+[0m14:32:36.112343 [debug] [Thread-3 (]: Using postgres connection "model.projet_carburants.gold_prix_quotidien_dept"
+[0m14:32:36.115692 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: COMMIT
+[0m14:32:36.230548 [debug] [Thread-3 (]: SQL status: COMMIT in 0.113 seconds
+[0m14:32:36.236840 [debug] [Thread-3 (]: Applying DROP to: "carburants"."gold"."gold_prix_quotidien_dept__dbt_backup"
+[0m14:32:36.244638 [debug] [Thread-3 (]: Using postgres connection "model.projet_carburants.gold_prix_quotidien_dept"
+[0m14:32:36.245609 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_prix_quotidien_dept"} */
+drop table if exists "carburants"."gold"."gold_prix_quotidien_dept__dbt_backup" cascade
+[0m14:32:36.280854 [debug] [Thread-3 (]: SQL status: DROP TABLE in 0.034 seconds
+[0m14:32:36.284308 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: Close
+[0m14:32:36.290891 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '02b9b58d-81dc-49bb-b0d9-f50880c64b48', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B6BC6D850>]}
+[0m14:32:36.294638 [info ] [Thread-3 (]: 3 of 5 OK created sql table model gold.gold_prix_quotidien_dept ................ [[32mSELECT 21824[0m in 25.45s]
+[0m14:32:36.299832 [debug] [Thread-3 (]: Finished running node model.projet_carburants.gold_prix_quotidien_dept
+[0m14:32:38.229836 [debug] [Thread-4 (]: SQL status: SELECT 1189491 in 27.297 seconds
+[0m14:32:38.248427 [debug] [Thread-4 (]: Using postgres connection "model.projet_carburants.gold_stations_prices"
+[0m14:32:38.250333 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stations_prices"} */
+alter table "carburants"."gold"."gold_stations_prices" rename to "gold_stations_prices__dbt_backup"
+[0m14:32:38.255923 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.004 seconds
+[0m14:32:38.264290 [debug] [Thread-4 (]: Using postgres connection "model.projet_carburants.gold_stations_prices"
+[0m14:32:38.266138 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stations_prices"} */
+alter table "carburants"."gold"."gold_stations_prices__dbt_tmp" rename to "gold_stations_prices"
+[0m14:32:38.271224 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.003 seconds
+[0m14:32:38.277549 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: COMMIT
+[0m14:32:38.278830 [debug] [Thread-4 (]: Using postgres connection "model.projet_carburants.gold_stations_prices"
+[0m14:32:38.279997 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: COMMIT
+[0m14:32:38.293506 [debug] [Thread-4 (]: SQL status: COMMIT in 0.012 seconds
+[0m14:32:38.298667 [debug] [Thread-4 (]: Applying DROP to: "carburants"."gold"."gold_stations_prices__dbt_backup"
+[0m14:32:38.302215 [debug] [Thread-4 (]: Using postgres connection "model.projet_carburants.gold_stations_prices"
+[0m14:32:38.304323 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stations_prices"} */
+drop table if exists "carburants"."gold"."gold_stations_prices__dbt_backup" cascade
+[0m14:32:38.409659 [debug] [Thread-4 (]: SQL status: DROP TABLE in 0.103 seconds
+[0m14:32:38.414202 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: Close
+[0m14:32:38.416826 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '02b9b58d-81dc-49bb-b0d9-f50880c64b48', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B6BA69550>]}
+[0m14:32:38.424662 [info ] [Thread-4 (]: 4 of 5 OK created sql table model gold.gold_stations_prices .................... [[32mSELECT 1189491[0m in 27.58s]
+[0m14:32:38.427941 [debug] [Thread-4 (]: Finished running node model.projet_carburants.gold_stations_prices
+[0m14:32:38.465100 [debug] [MainThread]: On master: COMMIT
+[0m14:32:38.467493 [debug] [MainThread]: Using postgres connection "master"
+[0m14:32:38.469429 [debug] [MainThread]: On master: COMMIT
+[0m14:32:38.473860 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m14:32:38.611803 [debug] [MainThread]: SQL status: COMMIT in 0.140 seconds
+[0m14:32:38.612801 [debug] [MainThread]: On master: Close
+[0m14:32:38.614682 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:32:38.615772 [debug] [MainThread]: Connection 'list_carburants' was properly closed.
+[0m14:32:38.616589 [debug] [MainThread]: Connection 'list_carburants' was properly closed.
+[0m14:32:38.617461 [debug] [MainThread]: Connection 'list_carburants_gold' was properly closed.
+[0m14:32:38.618267 [debug] [MainThread]: Connection 'list_carburants_silver' was properly closed.
+[0m14:32:38.622086 [debug] [MainThread]: Connection 'model.projet_carburants.silver_prices' was properly closed.
+[0m14:32:38.624536 [debug] [MainThread]: Connection 'model.projet_carburants.gold_stats_region' was properly closed.
+[0m14:32:38.625824 [debug] [MainThread]: Connection 'model.projet_carburants.gold_stations_prices' was properly closed.
+[0m14:32:38.627263 [debug] [MainThread]: Connection 'model.projet_carburants.gold_prix_quotidien_dept' was properly closed.
+[0m14:32:38.640448 [info ] [MainThread]: 
+[0m14:32:38.645810 [info ] [MainThread]: Finished running 5 table models in 0 hours 0 minutes and 54.26 seconds (54.26s).
+[0m14:32:38.663369 [debug] [MainThread]: Command end result
+[0m14:32:38.890519 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\manifest.json
+[0m14:32:38.969124 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\semantic_manifest.json
+[0m14:32:39.008747 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\osi_document.json
+[0m14:32:39.141006 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\run_results.json
+[0m14:32:39.142242 [info ] [MainThread]: 
+[0m14:32:39.147794 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:32:39.149571 [info ] [MainThread]: 
+[0m14:32:39.152317 [info ] [MainThread]: Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=5
+[0m14:32:39.168082 [debug] [MainThread]: Command `dbt run` succeeded at 14:32:39.167206 after 59.33 seconds
+[0m14:32:39.177935 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B6B8B59D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B6B0864B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026B6B3CFCB0>]}
+[0m14:32:39.179965 [debug] [MainThread]: Flushing usage events
+[0m14:32:41.228121 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:04:33.259433 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D931FE1E80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D9347D7ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D9347D7890>]}
+
+
+============================== 15:04:33.272866 | fd387733-513f-4caa-accc-a2e4dafdf937 ==============================
+[0m15:04:33.272866 [info ] [MainThread]: Running with dbt=1.12.0
+[0m15:04:33.275525 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\ishimwe elodie\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\ishimwe elodie\\Desktop\\Luminy\\Nouveau dossier\\projet-carburants\\dbt_carburants\\logs'}
+[0m15:04:34.530576 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'fd387733-513f-4caa-accc-a2e4dafdf937', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D932729940>]}
+[0m15:04:34.746438 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'fd387733-513f-4caa-accc-a2e4dafdf937', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D93056D6A0>]}
+[0m15:04:34.753169 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m15:04:36.684895 [debug] [MainThread]: checksum: f2b7e952cbd10a45fd095afc2a910c2b1a575737220b2096ff63b1100c995e18, vars: {}, profile: dbt_carburants, target: dev, version: 1.12.0
+[0m15:04:37.659398 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m15:04:37.660910 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m15:04:37.661947 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m15:04:37.690327 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'fd387733-513f-4caa-accc-a2e4dafdf937', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D934E3E350>]}
+[0m15:04:38.217586 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\manifest.json
+[0m15:04:38.231803 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\semantic_manifest.json
+[0m15:04:38.410399 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\osi_document.json
+[0m15:04:38.483698 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'fd387733-513f-4caa-accc-a2e4dafdf937', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D934D7E7B0>]}
+[0m15:04:38.485323 [info ] [MainThread]: Found 5 models, 3 data tests, 1 source, 478 macros
+[0m15:04:38.487846 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'fd387733-513f-4caa-accc-a2e4dafdf937', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D934E0B850>]}
+[0m15:04:38.494548 [info ] [MainThread]: 
+[0m15:04:38.496258 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m15:04:38.498161 [info ] [MainThread]: 
+[0m15:04:38.500707 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m15:04:38.515269 [debug] [ThreadPool]: Acquiring new postgres connection 'list_carburants'
+[0m15:04:38.534398 [debug] [ThreadPool]: Acquiring new postgres connection 'list_carburants'
+[0m15:04:39.515437 [debug] [ThreadPool]: Using postgres connection "list_carburants"
+[0m15:04:39.516928 [debug] [ThreadPool]: Using postgres connection "list_carburants"
+[0m15:04:39.518267 [debug] [ThreadPool]: On list_carburants: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "connection_name": "list_carburants"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m15:04:39.520835 [debug] [ThreadPool]: On list_carburants: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "connection_name": "list_carburants"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m15:04:39.522018 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:04:39.523130 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:04:39.717370 [debug] [ThreadPool]: SQL status: SELECT 6 in 0.195 seconds
+[0m15:04:39.718630 [debug] [ThreadPool]: SQL status: SELECT 6 in 0.195 seconds
+[0m15:04:39.723897 [debug] [ThreadPool]: On list_carburants: Close
+[0m15:04:39.727613 [debug] [ThreadPool]: On list_carburants: Close
+[0m15:04:39.737517 [debug] [ThreadPool]: Acquiring new postgres connection 'list_carburants_gold'
+[0m15:04:39.761032 [debug] [ThreadPool]: Using postgres connection "list_carburants_gold"
+[0m15:04:39.762806 [debug] [ThreadPool]: On list_carburants_gold: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "connection_name": "list_carburants_gold"} */
+select
+      'carburants' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'gold'
+    union all
+    select
+      'carburants' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'gold'
+    union all
+    select
+      'carburants' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'gold'
+    union all
+    select distinct
+     'carburants' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'gold'
+  
+[0m15:04:39.764985 [debug] [ThreadPool]: Acquiring new postgres connection 'list_carburants_silver'
+[0m15:04:39.766508 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:04:39.776273 [debug] [ThreadPool]: Using postgres connection "list_carburants_silver"
+[0m15:04:39.780687 [debug] [ThreadPool]: On list_carburants_silver: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "connection_name": "list_carburants_silver"} */
+select
+      'carburants' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'silver'
+    union all
+    select
+      'carburants' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'silver'
+    union all
+    select
+      'carburants' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'silver'
+    union all
+    select distinct
+     'carburants' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'silver'
+  
+[0m15:04:39.782430 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m15:04:40.020477 [debug] [ThreadPool]: SQL status: SELECT 2 in 0.238 seconds
+[0m15:04:40.023802 [debug] [ThreadPool]: On list_carburants_silver: ROLLBACK
+[0m15:04:40.026113 [debug] [ThreadPool]: On list_carburants_silver: Close
+[0m15:04:40.048100 [debug] [ThreadPool]: SQL status: SELECT 3 in 0.282 seconds
+[0m15:04:40.053420 [debug] [ThreadPool]: On list_carburants_gold: ROLLBACK
+[0m15:04:40.055770 [debug] [ThreadPool]: On list_carburants_gold: Close
+[0m15:04:40.103440 [debug] [MainThread]: Using postgres connection "master"
+[0m15:04:40.105075 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m15:04:40.106532 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:04:40.392933 [debug] [MainThread]: SQL status: SELECT 0 in 0.286 seconds
+[0m15:04:40.395922 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'fd387733-513f-4caa-accc-a2e4dafdf937', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D9350EF790>]}
+[0m15:04:40.396961 [debug] [MainThread]: On master: ROLLBACK
+[0m15:04:40.411728 [debug] [MainThread]: On master: COMMIT
+[0m15:04:40.416662 [debug] [MainThread]: Using postgres connection "master"
+[0m15:04:40.418113 [debug] [MainThread]: On master: COMMIT
+[0m15:04:40.421773 [debug] [MainThread]: SQL status: COMMIT in 0.001 seconds
+[0m15:04:40.423032 [debug] [MainThread]: On master: Close
+[0m15:04:40.559745 [debug] [Thread-2 (]: Began running node model.projet_carburants.silver_stations
+[0m15:04:40.561798 [debug] [Thread-1 (]: Began running node model.projet_carburants.silver_prices
+[0m15:04:40.564100 [info ] [Thread-2 (]: 2 of 5 START sql table model silver.silver_stations ............................ [RUN]
+[0m15:04:40.575228 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.projet_carburants.silver_stations'
+[0m15:04:40.576888 [debug] [Thread-2 (]: Began compiling node model.projet_carburants.silver_stations
+[0m15:04:40.565917 [info ] [Thread-1 (]: 1 of 5 START sql table model silver.silver_prices .............................. [RUN]
+[0m15:04:40.627057 [debug] [Thread-1 (]: Acquiring new postgres connection 'model.projet_carburants.silver_prices'
+[0m15:04:40.641690 [debug] [Thread-2 (]: Writing injected SQL for node "model.projet_carburants.silver_stations"
+[0m15:04:40.646915 [debug] [Thread-1 (]: Began compiling node model.projet_carburants.silver_prices
+[0m15:04:40.674731 [debug] [Thread-1 (]: Writing injected SQL for node "model.projet_carburants.silver_prices"
+[0m15:04:40.680965 [debug] [Thread-2 (]: Began executing node model.projet_carburants.silver_stations
+[0m15:04:40.707112 [debug] [Thread-1 (]: Began executing node model.projet_carburants.silver_prices
+[0m15:04:41.299405 [debug] [Thread-1 (]: Writing runtime sql for node "model.projet_carburants.silver_prices"
+[0m15:04:41.301017 [debug] [Thread-2 (]: Writing runtime sql for node "model.projet_carburants.silver_stations"
+[0m15:04:41.327873 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.silver_stations"
+[0m15:04:41.342362 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_stations"} */
+
+  
+    
+
+  create  table "carburants"."silver"."silver_stations__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+with source_data as (
+    select
+        id,
+        snapshot_date,
+        nullif(trim(adresse), '') as adresse,
+        nullif(trim(ville), '') as ville,
+        nullif(trim(cp), '') as cp,
+        nullif(trim(departement), '') as departement,
+        nullif(trim(region), '') as region,
+        nullif(trim(code_departement), '') as code_departement,
+
+        -- Type de station (A = Autoroute, R = Route)
+        nullif(trim(pop), '') as type_station,
+
+        -- Services disponibles
+        nullif(trim(services_service), '') as services,
+
+        -- Coordonnées GPS nettoyées
+        case
+            when abs(cast(latitude as double precision)) > 1000
+                then cast(latitude as double precision) / 100000.0
+            else cast(latitude as double precision)
+        end as latitude,
+
+        case
+            when abs(cast(longitude as double precision)) > 1000
+                then cast(longitude as double precision) / 100000.0
+            else cast(longitude as double precision)
+        end as longitude,
+
+        nullif(trim(carburants_disponibles), '') as carburants_disponibles,
+        nullif(trim(horaires_automate_24_24), '') as horaires_automate_24_24,
+        gazole_prix, sp95_prix, sp98_prix, e10_prix, e85_prix, gplc_prix
+    from "carburants"."public"."carburants_raw"
+    where id is not null
+)
+
+-- Une seule ligne par station : la plus récente
+select distinct on (id)
+    id,
+    adresse,
+    ville,
+    cp,
+    departement,
+    region,
+    code_departement,
+    type_station,
+    services,
+    latitude,
+    longitude,
+    carburants_disponibles,
+    horaires_automate_24_24,
+    snapshot_date as derniere_vue,
+    current_timestamp as date_collecte
+from source_data
+where latitude is not null
+    and longitude is not null
+    and (
+        gazole_prix is not null
+        or sp95_prix is not null
+        or sp98_prix is not null
+        or e10_prix is not null
+        or e85_prix is not null
+        or gplc_prix is not null
+    )
+order by id, snapshot_date desc
+  );
+  
+[0m15:04:41.344999 [debug] [Thread-1 (]: Using postgres connection "model.projet_carburants.silver_prices"
+[0m15:04:41.360024 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m15:04:41.363730 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_prices"} */
+
+  
+    
+
+  create  table "carburants"."silver"."silver_prices__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'gazole' as carburant,
+    cast(gazole_prix as double precision) as prix,
+    cast(gazole_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where gazole_prix is not null
+
+union all
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'sp95' as carburant,
+    cast(sp95_prix as double precision) as prix,
+    cast(sp95_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where sp95_prix is not null
+
+union all
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'sp98' as carburant,
+    cast(sp98_prix as double precision) as prix,
+    cast(sp98_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where sp98_prix is not null
+
+union all
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'e10' as carburant,
+    cast(e10_prix as double precision) as prix,
+    cast(e10_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where e10_prix is not null
+
+union all
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'e85' as carburant,
+    cast(e85_prix as double precision) as prix,
+    cast(e85_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where e85_prix is not null
+
+union all
+
+
+select
+    id as station_id,
+    snapshot_date,
+    'gplc' as carburant,
+    cast(gplc_prix as double precision) as prix,
+    cast(gplc_maj as timestamp) as date_maj
+from "carburants"."public"."carburants_raw"
+where gplc_prix is not null
+
+
+  );
+  
+[0m15:04:41.366742 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m15:04:57.085409 [debug] [Thread-2 (]: SQL status: SELECT 9916 in 15.712 seconds
+[0m15:04:57.294788 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.silver_stations"
+[0m15:04:57.296850 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_stations"} */
+alter table "carburants"."silver"."silver_stations" rename to "silver_stations__dbt_backup"
+[0m15:04:57.306384 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.008 seconds
+[0m15:04:57.315167 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.silver_stations"
+[0m15:04:57.316399 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_stations"} */
+alter table "carburants"."silver"."silver_stations__dbt_tmp" rename to "silver_stations"
+[0m15:04:57.320352 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.003 seconds
+[0m15:04:57.513797 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: COMMIT
+[0m15:04:57.515701 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.silver_stations"
+[0m15:04:57.516617 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: COMMIT
+[0m15:04:57.545258 [debug] [Thread-2 (]: SQL status: COMMIT in 0.028 seconds
+[0m15:04:57.580423 [debug] [Thread-2 (]: Applying DROP to: "carburants"."silver"."silver_stations__dbt_backup"
+[0m15:04:57.610371 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.silver_stations"
+[0m15:04:57.611618 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_stations"} */
+drop table if exists "carburants"."silver"."silver_stations__dbt_backup" cascade
+[0m15:04:57.679896 [debug] [Thread-2 (]: SQL status: DROP TABLE in 0.067 seconds
+[0m15:04:57.767812 [debug] [Thread-2 (]: On model.projet_carburants.silver_stations: Close
+[0m15:04:58.136604 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'fd387733-513f-4caa-accc-a2e4dafdf937', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D934E531D0>]}
+[0m15:04:58.165688 [info ] [Thread-2 (]: 2 of 5 OK created sql table model silver.silver_stations ....................... [[32mSELECT 9916[0m in 17.24s]
+[0m15:04:58.188283 [debug] [Thread-2 (]: Finished running node model.projet_carburants.silver_stations
+[0m15:05:36.546483 [debug] [Thread-1 (]: SQL status: SELECT 1222427 in 55.132 seconds
+[0m15:05:36.702294 [debug] [Thread-1 (]: Using postgres connection "model.projet_carburants.silver_prices"
+[0m15:05:36.704645 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_prices"} */
+alter table "carburants"."silver"."silver_prices" rename to "silver_prices__dbt_backup"
+[0m15:05:36.742821 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.034 seconds
+[0m15:05:36.757753 [debug] [Thread-1 (]: Using postgres connection "model.projet_carburants.silver_prices"
+[0m15:05:36.763949 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_prices"} */
+alter table "carburants"."silver"."silver_prices__dbt_tmp" rename to "silver_prices"
+[0m15:05:36.768011 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.002 seconds
+[0m15:05:36.779384 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: COMMIT
+[0m15:05:36.780706 [debug] [Thread-1 (]: Using postgres connection "model.projet_carburants.silver_prices"
+[0m15:05:36.782109 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: COMMIT
+[0m15:05:36.789094 [debug] [Thread-1 (]: SQL status: COMMIT in 0.005 seconds
+[0m15:05:36.798325 [debug] [Thread-1 (]: Applying DROP to: "carburants"."silver"."silver_prices__dbt_backup"
+[0m15:05:36.803080 [debug] [Thread-1 (]: Using postgres connection "model.projet_carburants.silver_prices"
+[0m15:05:36.804888 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.silver_prices"} */
+drop table if exists "carburants"."silver"."silver_prices__dbt_backup" cascade
+[0m15:05:36.905515 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.095 seconds
+[0m15:05:36.916121 [debug] [Thread-1 (]: On model.projet_carburants.silver_prices: Close
+[0m15:05:36.948528 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'fd387733-513f-4caa-accc-a2e4dafdf937', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D934F7B330>]}
+[0m15:05:36.961261 [info ] [Thread-1 (]: 1 of 5 OK created sql table model silver.silver_prices ......................... [[32mSELECT 1222427[0m in 56.30s]
+[0m15:05:36.970019 [debug] [Thread-1 (]: Finished running node model.projet_carburants.silver_prices
+[0m15:05:37.017949 [debug] [Thread-2 (]: Began running node model.projet_carburants.gold_stats_region
+[0m15:05:37.021208 [debug] [Thread-3 (]: Began running node model.projet_carburants.gold_prix_quotidien_dept
+[0m15:05:37.034378 [debug] [Thread-4 (]: Began running node model.projet_carburants.gold_stations_prices
+[0m15:05:37.029157 [info ] [Thread-2 (]: 5 of 5 START sql table model gold.gold_stats_region ............................ [RUN]
+[0m15:05:37.037308 [info ] [Thread-3 (]: 3 of 5 START sql table model gold.gold_prix_quotidien_dept ..................... [RUN]
+[0m15:05:37.042443 [info ] [Thread-4 (]: 4 of 5 START sql table model gold.gold_stations_prices ......................... [RUN]
+[0m15:05:37.051181 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.projet_carburants.silver_stations, now model.projet_carburants.gold_stats_region)
+[0m15:05:37.061824 [debug] [Thread-3 (]: Acquiring new postgres connection 'model.projet_carburants.gold_prix_quotidien_dept'
+[0m15:05:37.063637 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.projet_carburants.gold_stations_prices'
+[0m15:05:37.069689 [debug] [Thread-4 (]: Began compiling node model.projet_carburants.gold_stations_prices
+[0m15:05:37.066799 [debug] [Thread-3 (]: Began compiling node model.projet_carburants.gold_prix_quotidien_dept
+[0m15:05:37.065325 [debug] [Thread-2 (]: Began compiling node model.projet_carburants.gold_stats_region
+[0m15:05:37.138089 [debug] [Thread-4 (]: Writing injected SQL for node "model.projet_carburants.gold_stations_prices"
+[0m15:05:37.142359 [debug] [Thread-3 (]: Writing injected SQL for node "model.projet_carburants.gold_prix_quotidien_dept"
+[0m15:05:37.158346 [debug] [Thread-2 (]: Writing injected SQL for node "model.projet_carburants.gold_stats_region"
+[0m15:05:37.167336 [debug] [Thread-2 (]: Began executing node model.projet_carburants.gold_stats_region
+[0m15:05:37.175252 [debug] [Thread-4 (]: Began executing node model.projet_carburants.gold_stations_prices
+[0m15:05:37.181005 [debug] [Thread-2 (]: Writing runtime sql for node "model.projet_carburants.gold_stats_region"
+[0m15:05:37.181924 [debug] [Thread-3 (]: Began executing node model.projet_carburants.gold_prix_quotidien_dept
+[0m15:05:37.186352 [debug] [Thread-4 (]: Writing runtime sql for node "model.projet_carburants.gold_stations_prices"
+[0m15:05:37.195222 [debug] [Thread-3 (]: Writing runtime sql for node "model.projet_carburants.gold_prix_quotidien_dept"
+[0m15:05:37.198616 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.gold_stats_region"
+[0m15:05:37.200658 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stats_region"} */
+
+  
+    
+
+  create  table "carburants"."gold"."gold_stats_region__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+select
+    p.snapshot_date,
+    s.region,
+    s.departement,
+    s.code_departement,
+    s.type_station,
+    p.carburant,
+    count(distinct s.id) as nb_stations,
+    round(avg(p.prix)::numeric, 3) as prix_moyen,
+    min(p.prix) as prix_min,
+    max(p.prix) as prix_max
+from "carburants"."silver"."silver_stations" s
+inner join "carburants"."silver"."silver_prices" p
+    on s.id = p.station_id
+group by
+    p.snapshot_date,
+    s.region,
+    s.departement,
+    s.code_departement,
+    s.type_station,
+    p.carburant
+  );
+  
+[0m15:05:37.203121 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m15:05:37.212161 [debug] [Thread-4 (]: Using postgres connection "model.projet_carburants.gold_stations_prices"
+[0m15:05:37.214259 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stations_prices"} */
+
+  
+    
+
+  create  table "carburants"."gold"."gold_stations_prices__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+select
+    s.id,
+    s.adresse,
+    s.ville,
+    s.cp,
+    s.departement,
+    s.region,
+    s.code_departement,
+    s.type_station,
+    s.services,
+    s.latitude,
+    s.longitude,
+    p.carburant,
+    p.prix,
+    p.date_maj,
+    p.snapshot_date,
+    s.date_collecte
+from "carburants"."silver"."silver_stations" s
+inner join "carburants"."silver"."silver_prices" p
+    on s.id = p.station_id
+  );
+  
+[0m15:05:37.216448 [debug] [Thread-3 (]: Using postgres connection "model.projet_carburants.gold_prix_quotidien_dept"
+[0m15:05:37.217816 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m15:05:37.219797 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_prix_quotidien_dept"} */
+
+  
+    
+
+  create  table "carburants"."gold"."gold_prix_quotidien_dept__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+-- Une ligne par jour x département x carburant : la série temporelle du projet
+select
+    p.snapshot_date,
+    s.code_departement,
+    s.departement,
+    s.region,
+    p.carburant,
+    count(distinct s.id) as nb_stations,
+    round(avg(p.prix)::numeric, 4) as prix_moyen,
+    round((percentile_cont(0.5) within group (order by p.prix))::numeric, 4) as prix_median
+from "carburants"."silver"."silver_stations" s
+inner join "carburants"."silver"."silver_prices" p
+    on s.id = p.station_id
+where p.prix between 0.5 and 4  -- écarte les prix aberrants
+group by
+    p.snapshot_date,
+    s.code_departement,
+    s.departement,
+    s.region,
+    p.carburant
+  );
+  
+[0m15:05:37.223942 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m15:06:05.977031 [debug] [Thread-2 (]: SQL status: SELECT 37756 in 28.764 seconds
+[0m15:06:06.055889 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.gold_stats_region"
+[0m15:06:06.059099 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stats_region"} */
+alter table "carburants"."gold"."gold_stats_region" rename to "gold_stats_region__dbt_backup"
+[0m15:06:06.072522 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.012 seconds
+[0m15:06:06.079671 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.gold_stats_region"
+[0m15:06:06.082910 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stats_region"} */
+alter table "carburants"."gold"."gold_stats_region__dbt_tmp" rename to "gold_stats_region"
+[0m15:06:06.090327 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.006 seconds
+[0m15:06:06.099543 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: COMMIT
+[0m15:06:06.101777 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.gold_stats_region"
+[0m15:06:06.103802 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: COMMIT
+[0m15:06:06.116612 [debug] [Thread-2 (]: SQL status: COMMIT in 0.011 seconds
+[0m15:06:06.123123 [debug] [Thread-2 (]: Applying DROP to: "carburants"."gold"."gold_stats_region__dbt_backup"
+[0m15:06:06.126778 [debug] [Thread-2 (]: Using postgres connection "model.projet_carburants.gold_stats_region"
+[0m15:06:06.128499 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stats_region"} */
+drop table if exists "carburants"."gold"."gold_stats_region__dbt_backup" cascade
+[0m15:06:06.178763 [debug] [Thread-2 (]: SQL status: DROP TABLE in 0.049 seconds
+[0m15:06:06.185331 [debug] [Thread-2 (]: On model.projet_carburants.gold_stats_region: Close
+[0m15:06:06.204744 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'fd387733-513f-4caa-accc-a2e4dafdf937', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D93531E350>]}
+[0m15:06:06.223723 [info ] [Thread-2 (]: 5 of 5 OK created sql table model gold.gold_stats_region ....................... [[32mSELECT 37756[0m in 29.15s]
+[0m15:06:06.237051 [debug] [Thread-2 (]: Finished running node model.projet_carburants.gold_stats_region
+[0m15:06:14.610481 [debug] [Thread-3 (]: SQL status: SELECT 22400 in 37.372 seconds
+[0m15:06:14.667492 [debug] [Thread-3 (]: Using postgres connection "model.projet_carburants.gold_prix_quotidien_dept"
+[0m15:06:14.669096 [debug] [Thread-4 (]: SQL status: SELECT 1222427 in 37.451 seconds
+[0m15:06:14.670615 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_prix_quotidien_dept"} */
+alter table "carburants"."gold"."gold_prix_quotidien_dept" rename to "gold_prix_quotidien_dept__dbt_backup"
+[0m15:06:14.677737 [debug] [Thread-4 (]: Using postgres connection "model.projet_carburants.gold_stations_prices"
+[0m15:06:14.680492 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stations_prices"} */
+alter table "carburants"."gold"."gold_stations_prices" rename to "gold_stations_prices__dbt_backup"
+[0m15:06:14.687611 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.008 seconds
+[0m15:06:14.689202 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.007 seconds
+[0m15:06:14.697437 [debug] [Thread-3 (]: Using postgres connection "model.projet_carburants.gold_prix_quotidien_dept"
+[0m15:06:14.710640 [debug] [Thread-4 (]: Using postgres connection "model.projet_carburants.gold_stations_prices"
+[0m15:06:14.713471 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_prix_quotidien_dept"} */
+alter table "carburants"."gold"."gold_prix_quotidien_dept__dbt_tmp" rename to "gold_prix_quotidien_dept"
+[0m15:06:14.715659 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stations_prices"} */
+alter table "carburants"."gold"."gold_stations_prices__dbt_tmp" rename to "gold_stations_prices"
+[0m15:06:14.724585 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.003 seconds
+[0m15:06:14.727156 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.006 seconds
+[0m15:06:14.738550 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: COMMIT
+[0m15:06:14.746524 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: COMMIT
+[0m15:06:14.749134 [debug] [Thread-3 (]: Using postgres connection "model.projet_carburants.gold_prix_quotidien_dept"
+[0m15:06:14.751130 [debug] [Thread-4 (]: Using postgres connection "model.projet_carburants.gold_stations_prices"
+[0m15:06:14.753033 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: COMMIT
+[0m15:06:14.755426 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: COMMIT
+[0m15:06:14.761531 [debug] [Thread-3 (]: SQL status: COMMIT in 0.005 seconds
+[0m15:06:14.763282 [debug] [Thread-4 (]: SQL status: COMMIT in 0.006 seconds
+[0m15:06:14.769507 [debug] [Thread-3 (]: Applying DROP to: "carburants"."gold"."gold_prix_quotidien_dept__dbt_backup"
+[0m15:06:14.776839 [debug] [Thread-4 (]: Applying DROP to: "carburants"."gold"."gold_stations_prices__dbt_backup"
+[0m15:06:14.782159 [debug] [Thread-3 (]: Using postgres connection "model.projet_carburants.gold_prix_quotidien_dept"
+[0m15:06:14.785012 [debug] [Thread-4 (]: Using postgres connection "model.projet_carburants.gold_stations_prices"
+[0m15:06:14.786798 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_prix_quotidien_dept"} */
+drop table if exists "carburants"."gold"."gold_prix_quotidien_dept__dbt_backup" cascade
+[0m15:06:14.788266 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "dbt_carburants", "target_name": "dev", "node_id": "model.projet_carburants.gold_stations_prices"} */
+drop table if exists "carburants"."gold"."gold_stations_prices__dbt_backup" cascade
+[0m15:06:14.836299 [debug] [Thread-3 (]: SQL status: DROP TABLE in 0.046 seconds
+[0m15:06:14.841575 [debug] [Thread-3 (]: On model.projet_carburants.gold_prix_quotidien_dept: Close
+[0m15:06:14.849707 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'fd387733-513f-4caa-accc-a2e4dafdf937', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D93521F9D0>]}
+[0m15:06:14.854969 [info ] [Thread-3 (]: 3 of 5 OK created sql table model gold.gold_prix_quotidien_dept ................ [[32mSELECT 22400[0m in 37.79s]
+[0m15:06:14.862382 [debug] [Thread-3 (]: Finished running node model.projet_carburants.gold_prix_quotidien_dept
+[0m15:06:14.955538 [debug] [Thread-4 (]: SQL status: DROP TABLE in 0.166 seconds
+[0m15:06:14.960689 [debug] [Thread-4 (]: On model.projet_carburants.gold_stations_prices: Close
+[0m15:06:14.963253 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'fd387733-513f-4caa-accc-a2e4dafdf937', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D935141550>]}
+[0m15:06:14.965300 [info ] [Thread-4 (]: 4 of 5 OK created sql table model gold.gold_stations_prices .................... [[32mSELECT 1222427[0m in 37.90s]
+[0m15:06:14.968667 [debug] [Thread-4 (]: Finished running node model.projet_carburants.gold_stations_prices
+[0m15:06:15.009597 [debug] [MainThread]: On master: COMMIT
+[0m15:06:15.015839 [debug] [MainThread]: Using postgres connection "master"
+[0m15:06:15.019044 [debug] [MainThread]: On master: COMMIT
+[0m15:06:15.020363 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m15:06:15.153566 [debug] [MainThread]: SQL status: COMMIT in 0.133 seconds
+[0m15:06:15.155539 [debug] [MainThread]: On master: Close
+[0m15:06:15.160888 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m15:06:15.162712 [debug] [MainThread]: Connection 'list_carburants' was properly closed.
+[0m15:06:15.163552 [debug] [MainThread]: Connection 'list_carburants' was properly closed.
+[0m15:06:15.164260 [debug] [MainThread]: Connection 'list_carburants_gold' was properly closed.
+[0m15:06:15.165836 [debug] [MainThread]: Connection 'list_carburants_silver' was properly closed.
+[0m15:06:15.166726 [debug] [MainThread]: Connection 'model.projet_carburants.gold_stats_region' was properly closed.
+[0m15:06:15.167530 [debug] [MainThread]: Connection 'model.projet_carburants.silver_prices' was properly closed.
+[0m15:06:15.168481 [debug] [MainThread]: Connection 'model.projet_carburants.gold_prix_quotidien_dept' was properly closed.
+[0m15:06:15.169797 [debug] [MainThread]: Connection 'model.projet_carburants.gold_stations_prices' was properly closed.
+[0m15:06:15.179960 [info ] [MainThread]: 
+[0m15:06:15.184809 [info ] [MainThread]: Finished running 5 table models in 0 hours 1 minutes and 36.67 seconds (96.67s).
+[0m15:06:15.198453 [debug] [MainThread]: Command end result
+[0m15:06:15.400779 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\manifest.json
+[0m15:06:15.490554 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\semantic_manifest.json
+[0m15:06:15.506942 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\osi_document.json
+[0m15:06:15.606978 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\ishimwe elodie\Desktop\Luminy\Nouveau dossier\projet-carburants\dbt_carburants\target\run_results.json
+[0m15:06:15.609108 [info ] [MainThread]: 
+[0m15:06:15.612151 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m15:06:15.614852 [info ] [MainThread]: 
+[0m15:06:15.621843 [info ] [MainThread]: Done. PASS=5 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=5
+[0m15:06:15.654307 [debug] [MainThread]: Command `dbt run` succeeded at 15:06:15.653409 after 103.15 seconds
+[0m15:06:15.665562 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D934F84AD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D93455A270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D9347C7AD0>]}
+[0m15:06:15.667591 [debug] [MainThread]: Flushing usage events
+[0m15:06:17.478578 [debug] [MainThread]: An error was encountered while trying to flush usage events

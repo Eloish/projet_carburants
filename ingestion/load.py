@@ -5,7 +5,8 @@ Relancer le script pour une même date remplace ce jour-là, sans doublons.
 
 Usage :
     python load.py                  # charge le snapshot le plus récent
-    python load.py --all            # charge tous les snapshots présents sur S3
+    python load.py --new            # charge seulement les snapshots absents de la base (usage quotidien)
+    python load.py --all            # recharge tous les snapshots présents sur S3
     python load.py --key 2026-10-17_07-00/prix_bruts.json
 """
 
@@ -132,11 +133,21 @@ def load_snapshot(engine: Engine, df: pd.DataFrame) -> None:
         )
 
 
+def loaded_dates(engine: Engine) -> set[date]:
+    """Dates de snapshot déjà présentes dans la table brute (ensemble vide si la table n'existe pas)."""
+    with engine.connect() as conn:
+        if not inspect(conn).has_table(TABLE, schema=SCHEMA):
+            return set()
+        result = conn.execute(text(f"select distinct snapshot_date from {SCHEMA}.{TABLE}"))
+        return set(result.scalars())
+
+
 # ---------- Main ----------
 def main() -> None:
     parser = argparse.ArgumentParser(description="Charge les snapshots S3 dans PostgreSQL.")
     group = parser.add_mutually_exclusive_group()
-    group.add_argument("--all", action="store_true", help="charger tous les snapshots S3")
+    group.add_argument("--all", action="store_true", help="recharger tous les snapshots S3")
+    group.add_argument("--new", action="store_true", help="charger seulement les snapshots absents de la base")
     group.add_argument("--key", help="charger un snapshot précis (clé S3)")
     args = parser.parse_args()
 
@@ -152,7 +163,14 @@ def main() -> None:
         all_keys = list_snapshot_keys(s3, BUCKET_NAME)
         if not all_keys:
             raise RuntimeError("Aucun snapshot trouvé sur S3.")
-        keys = all_keys if args.all else [all_keys[-1]]
+        if args.all:
+            keys = all_keys
+        elif args.new:
+            deja = loaded_dates(engine)
+            keys = [k for k in all_keys if snapshot_date_from_key(k) not in deja]
+            log.info("%d date(s) déjà en base, %d snapshot(s) nouveau(x) à charger.", len(deja), len(keys))
+        else:
+            keys = [all_keys[-1]]
 
     for key in keys:
         log.info("Chargement de %s", key)

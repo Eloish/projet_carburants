@@ -321,3 +321,157 @@
 01:26:22.060611 [info ]: Loading ~/.dbt/profiles.yml
 01:26:22.792630 [debug]: Ignoring unsupported LSP notification
 01:35:56.034180 [info ]: Loading ~/.dbt/profiles.yml
+==================== 2026-11-22T12:44:08.510645Z | 00000000-0000-0000-0000-000000000000 ====================
+==================== 2026-11-22T12:44:08.541865Z | f294dbb6-f102-491c-864f-107a5cea8772 ====================
+12:44:08.544022 [info ]: Starting dbt LSP server
+12:44:08.552465 [info ]: Connecting to LSP client on port 8000
+12:44:08.570361 [info ]: Successfully connected to LSP client
+12:44:08.571181 [info ]: Creating LSP service...
+12:44:08.604538 [info ]: Creating LSP server...
+12:44:08.604613 [info ]: Starting LSP server...
+12:44:10.456900 [info ]: Loading ~/.dbt/profiles.yml
+12:44:10.504275 [info ]: Loading ~/.dbt/profiles.yml
+12:44:25.545896 [debug]: Ignoring unsupported LSP notification
+12:44:25.550759 [info ]: Loading ~/.dbt/profiles.yml
+12:44:27.241306 [debug]: Ignoring unsupported LSP notification
+12:44:28.045025 [debug]: Ignoring unsupported LSP notification
+12:44:28.424366 [debug]: Ignoring unsupported LSP notification
+12:44:30.002654 [debug]: Ignoring unsupported LSP notification
+12:44:30.815988 [debug]: Ignoring unsupported LSP notification
+12:44:31.529764 [debug]: Ignoring unsupported LSP notification
+12:44:32.865400 [debug]: Ignoring unsupported LSP notification
+12:44:34.063697 [debug]: Ignoring unsupported LSP notification
+12:44:35.242907 [debug]: Ignoring unsupported LSP notification
+12:44:56.473896 [info ]: Loading ~/.dbt/profiles.yml
+12:45:35.187050 [info ]: Loading ~/.dbt/profiles.yml
+12:45:35.654803 [debug]: Ignoring unsupported LSP notification
+12:49:24.705085 [info ]: Loading ~/.dbt/profiles.yml
+12:49:27.552097 [info ]: Loading ~/.dbt/profiles.yml
+12:49:38.885595 [info ]: Loading ~/.dbt/profiles.yml
+13:06:17.460648 [info ]: Loading ~/.dbt/profiles.yml
+13:07:04.369993 [info ]: Loading ~/.dbt/profiles.yml
+13:07:04.876524 [info ]: Loading ~/.dbt/profiles.yml
+13:08:24.212504 [info ]: Loading ~/.dbt/profiles.yml
+13:09:31.472188 [debug]: Ignoring unsupported LSP notification
+13:09:31.883260 [debug]: Ignoring unsupported LSP notification
+13:09:33.531321 [debug]: Ignoring unsupported LSP notification
+13:09:33.531819 [debug]: Ignoring unsupported LSP notification
+13:09:44.135912 [debug]: Ignoring unsupported LSP notification
+13:09:44.529937 [debug]: Ignoring unsupported LSP notification
+13:10:22.638592 [debug]: Ignoring unsupported LSP notification
+13:10:22.711766 [debug]: Ignoring unsupported LSP notification
+13:10:41.051609 [debug]: Ignoring unsupported LSP notification
+13:10:41.117080 [debug]: Ignoring unsupported LSP notification
+13:21:48.579397 [debug]: Ignoring unsupported LSP notification
+13:21:48.688582 [debug]: Ignoring unsupported LSP notification
+13:27:16.145201 [debug]: Ignoring unsupported LSP notification
+13:27:16.146046 [debug]: Ignoring unsupported LSP notification
+13:29:06.352990 [debug]: Ignoring unsupported LSP notification
+13:29:06.431941 [debug]: Ignoring unsupported LSP notification
+13:31:46.360221 [info ]: Loading ~/.dbt/profiles.yml
+13:32:11.382893 [info ]: Loading ~/.dbt/profiles.yml
+13:36:07.118877 [debug]: Ignoring unsupported LSP notification
+13:36:07.423318 [debug]: Ignoring unsupported LSP notification
+13:38:36.566299 [debug]: Ignoring unsupported LSP notification
+13:38:36.921836 [debug]: Ignoring unsupported LSP notification
+13:42:33.206108 [info ]: Loading ~/.dbt/profiles.yml
+13:49:44.830572 [info ]: Loading ~/.dbt/profiles.yml
+13:49:45.356572 [info ]: Loading ~/.dbt/profiles.yml
+13:49:46.964148 [info ]: Loading ~/.dbt/profiles.yml
+13:49:57.079829 [info ]: Loading ~/.dbt/profiles.yml
+13:51:26.372318 [info ]: Loading ~/.dbt/profiles.yml
+13:51:28.556794 [debug]: Ignoring unsupported LSP notification
+13:51:28.564297 [info ]: Loading ~/.dbt/profiles.yml
+13:51:31.752913 [info ]: Loading ~/.dbt/profiles.yml
+13:54:37.413790 [info ]: Loading ~/.dbt/profiles.yml
+14:02:10.309968 [debug]: Ignoring unsupported LSP notification
+14:02:10.374354 [debug]: Ignoring unsupported LSP notification
+14:02:11.219557 [info ]: Loading ~/.dbt/profiles.yml
+14:02:35.142045 [info ]: Loading ~/.dbt/profiles.yml
+14:03:56.818431 [debug]: Ignoring unsupported LSP notification
+14:03:56.969139 [debug]: Ignoring unsupported LSP notification
+14:04:42.185146 [info ]: Loading ~/.dbt/profiles.yml
+14:04:42.613902 [info ]: Loading ~/.dbt/profiles.yml
+14:05:28.720217 [info ]: Loading ~/.dbt/profiles.yml
+14:05:31.276480 [info ]: Loading ~/.dbt/profiles.yml
+14:05:37.714715 [info ]: Loading ~/.dbt/profiles.yml
+14:14:34.028035 [info ]: Loading ~/.dbt/profiles.yml
+14:15:33.560228 [debug]: Ignoring unsupported LSP notification
+14:15:33.578990 [debug]: Ignoring unsupported LSP notification
+14:17:28.730218 [debug]: Ignoring unsupported LSP notification
+14:17:28.860419 [debug]: Ignoring unsupported LSP notification
+14:20:37.409875 [info ]: Loading ~/.dbt/profiles.yml
+14:20:38.444712 [info ]: Loading ~/.dbt/profiles.yml
+14:20:39.302335 [info ]: Loading ~/.dbt/profiles.yml
+14:20:40.158981 [info ]: Loading ~/.dbt/profiles.yml
+14:20:40.588652 [info ]: Loading ~/.dbt/profiles.yml
+14:20:41.355173 [info ]: Loading ~/.dbt/profiles.yml
+14:20:41.857412 [info ]: Loading ~/.dbt/profiles.yml
+14:20:42.286216 [info ]: Loading ~/.dbt/profiles.yml
+14:20:42.758593 [info ]: Loading ~/.dbt/profiles.yml
+14:20:43.437207 [info ]: Loading ~/.dbt/profiles.yml
+14:20:46.304916 [info ]: Loading ~/.dbt/profiles.yml
+14:20:47.595865 [info ]: Loading ~/.dbt/profiles.yml
+14:20:48.020236 [info ]: Loading ~/.dbt/profiles.yml
+14:20:48.534677 [info ]: Loading ~/.dbt/profiles.yml
+14:20:49.035737 [info ]: Loading ~/.dbt/profiles.yml
+14:20:49.554509 [info ]: Loading ~/.dbt/profiles.yml
+14:20:50.037019 [info ]: Loading ~/.dbt/profiles.yml
+14:20:50.538002 [info ]: Loading ~/.dbt/profiles.yml
+14:20:51.566522 [info ]: Loading ~/.dbt/profiles.yml
+14:20:52.611034 [info ]: Loading ~/.dbt/profiles.yml
+14:20:53.094884 [info ]: Loading ~/.dbt/profiles.yml
+14:20:53.608693 [info ]: Loading ~/.dbt/profiles.yml
+14:20:54.092475 [info ]: Loading ~/.dbt/profiles.yml
+14:20:54.749284 [info ]: Loading ~/.dbt/profiles.yml
+14:20:55.124843 [info ]: Loading ~/.dbt/profiles.yml
+14:21:03.338291 [info ]: Loading ~/.dbt/profiles.yml
+14:21:11.591509 [info ]: Loading ~/.dbt/profiles.yml
+14:21:37.813464 [info ]: Loading ~/.dbt/profiles.yml
+14:21:38.916685 [info ]: Loading ~/.dbt/profiles.yml
+14:22:01.971470 [info ]: Loading ~/.dbt/profiles.yml
+14:22:35.868527 [info ]: Loading ~/.dbt/profiles.yml
+14:22:39.288977 [info ]: Loading ~/.dbt/profiles.yml
+14:22:45.921863 [info ]: Loading ~/.dbt/profiles.yml
+14:23:01.506006 [info ]: Loading ~/.dbt/profiles.yml
+14:23:07.076637 [info ]: Loading ~/.dbt/profiles.yml
+14:23:29.398407 [info ]: Loading ~/.dbt/profiles.yml
+14:23:30.523861 [info ]: Loading ~/.dbt/profiles.yml
+14:23:56.098131 [info ]: Loading ~/.dbt/profiles.yml
+14:24:00.512163 [info ]: Loading ~/.dbt/profiles.yml
+14:24:02.711770 [info ]: Loading ~/.dbt/profiles.yml
+14:24:14.996235 [info ]: Loading ~/.dbt/profiles.yml
+14:24:19.441886 [info ]: Loading ~/.dbt/profiles.yml
+14:24:31.806160 [info ]: Loading ~/.dbt/profiles.yml
+14:24:36.230914 [info ]: Loading ~/.dbt/profiles.yml
+14:24:37.339600 [info ]: Loading ~/.dbt/profiles.yml
+14:24:52.980488 [info ]: Loading ~/.dbt/profiles.yml
+14:24:56.288842 [info ]: Loading ~/.dbt/profiles.yml
+14:24:57.447437 [info ]: Loading ~/.dbt/profiles.yml
+14:25:10.860122 [info ]: Loading ~/.dbt/profiles.yml
+14:25:27.703870 [info ]: Loading ~/.dbt/profiles.yml
+14:25:31.056388 [info ]: Loading ~/.dbt/profiles.yml
+14:25:34.347935 [info ]: Loading ~/.dbt/profiles.yml
+14:25:38.824950 [info ]: Loading ~/.dbt/profiles.yml
+14:25:48.043640 [info ]: Loading ~/.dbt/profiles.yml
+14:26:02.185479 [info ]: Loading ~/.dbt/profiles.yml
+14:26:16.195848 [info ]: Loading ~/.dbt/profiles.yml
+14:26:25.281036 [info ]: Loading ~/.dbt/profiles.yml
+14:26:29.872643 [info ]: Loading ~/.dbt/profiles.yml
+14:30:18.982777 [info ]: Loading ~/.dbt/profiles.yml
+14:45:01.257335 [info ]: Loading ~/.dbt/profiles.yml
+14:59:40.707077 [info ]: Loading ~/.dbt/profiles.yml
+14:59:42.864213 [info ]: Loading ~/.dbt/profiles.yml
+18:26:24.945398 [debug]: Ignoring unsupported LSP notification
+18:26:24.976405 [debug]: Ignoring unsupported LSP notification
+18:26:26.550965 [info ]: Loading ~/.dbt/profiles.yml
+18:26:27.443341 [info ]: Loading ~/.dbt/profiles.yml
+18:26:31.083605 [info ]: Loading ~/.dbt/profiles.yml
+18:26:31.623680 [info ]: Loading ~/.dbt/profiles.yml
+01:27:25.231450 [debug]: Ignoring unsupported LSP notification
+01:27:25.275421 [debug]: Ignoring unsupported LSP notification
+01:27:37.193913 [info ]: Loading ~/.dbt/profiles.yml
+01:27:37.658566 [info ]: Loading ~/.dbt/profiles.yml
+01:27:41.044600 [info ]: Loading ~/.dbt/profiles.yml
+01:27:41.312706 [info ]: Loading ~/.dbt/profiles.yml
+01:27:44.101594 [info ]: Loading ~/.dbt/profiles.yml
